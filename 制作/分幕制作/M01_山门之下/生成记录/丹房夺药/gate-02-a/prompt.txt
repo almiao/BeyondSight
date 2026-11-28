@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] One continuous fixed waist-level 50 mm medium shot from the corridor side. The dispensary clerk at frame left slides his right hand across the opening and sets the small sealed celadon bottle upright into Lu Xun’s open right palm at frame right. Lu Xun closes his fingers around its body and withdraws it toward his chest, glancing down at the three red marks on its label. The clerk releases the bottle completely and withdraws behind the counter. The cork and ochre seal stay fully seated. End with the bottle clearly held only by Lu Xun. No cut, additional hands, other bottles, or speech.
+
+overall_soundscape: Quiet dawn air in the dispensary, faint fabric movement and one soft ceramic tap. No intelligible speech.
+
+non_diegetic_music: N/A

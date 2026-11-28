@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] One fixed close insert of the two men’s hands against the same dispensary counter. At the opening Lu Xun’s pale gray coarse sleeve enters from screen left and his right hand holds the sealed bottle at chest height. Yan Cheng’s neatly edged dark sleeve enters from screen right. In one short sudden motion Yan Cheng closes his right hand around the bottle’s shoulder and draws it rightward. Lu Xun’s fingers open and his empty right hand stays momentarily suspended screen left. Hold on the still sealed celadon bottle now fully supported by Yan Cheng’s right hand on screen right. Keep the small size, three red label marks and wooden cork visible. There is only one bottle and one right hand from each performer. Maintain the screen axis with no cut or speech.
+
+overall_soundscape: One brief fabric scrape, a soft ceramic knock against a finger and low dispensary room tone.
+
+non_diegetic_music: N/A

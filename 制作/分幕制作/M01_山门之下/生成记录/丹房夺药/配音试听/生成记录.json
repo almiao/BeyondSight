@@ -1,0 +1,82 @@
+{
+  "model": "OpenBMB/VoxCPM2",
+  "production": "Codex 根据剧本编配表演、合成后按句剪辑；本地模型发声",
+  "source": "故事/山门/新版/M01_山门之下.md",
+  "dialogue": [
+    {
+      "role": "严承",
+      "text": "陆寻，你这瓶让给我。",
+      "instruction": "青年男声，音色靠前、干净，清楚从容，说话像在确认安排。叫名字像招呼同门。你这瓶连起来说，让给我自然下落，像觉得对方肯定会答应。普通话，单人对话干声，只读台词。",
+      "pauseAfterSeconds": 0.24,
+      "seed": 22611128,
+      "reference": "制作/公共资产/声线/候选/v01/C03/声线试音.wav",
+      "referenceSHA256": "d8d4e6694ef55c62830bb22da39880fb3094475e1cb7eaf06f5b696884c1807a"
+    },
+    {
+      "role": "陆寻",
+      "text": "我排了三个月。你等下一炉吧。",
+      "instruction": "青年男声，中低、偏干，近讲，字短而稳，气息向下沉。先忍住火，三个月压实。略停。你等下一炉吧短短说完，平静，声音低收。普通话，单人对话干声，只读台词。",
+      "pauseAfterSeconds": 0.64,
+      "seed": 22611129,
+      "reference": "制作/公共资产/声线/候选/v01/C01/声线试音.wav",
+      "referenceSHA256": "c330ea53d6ed273633bb20f4fdde2a4a6ce5bb56abc076fdcfe1a99ea4803c6d"
+    },
+    {
+      "role": "严承",
+      "text": "钱我付了。剩下的送你。",
+      "instruction": "青年男声，音色靠前、干净，清楚从容，说话像在确认安排。刚喝过一口药，说钱我付了时理所当然。停很短，剩下的送你口气轻，话说完就走。普通话，单人对话干声，只读台词。",
+      "pauseAfterSeconds": 0.18,
+      "seed": 22611130,
+      "reference": "制作/公共资产/声线/候选/v01/C03/声线试音.wav",
+      "referenceSHA256": "d8d4e6694ef55c62830bb22da39880fb3094475e1cb7eaf06f5b696884c1807a"
+    },
+    {
+      "role": "陆寻",
+      "text": "我什么时候答应卖给你了？",
+      "instruction": "青年男声，中低、偏干，近讲，字短而稳，气息向下沉。对面话音刚落便接上，短促、有怒意。前半句连过去，答应两字突然清楚着力，最后几个字落下。普通话，单人对话干声，只读台词。",
+      "pauseAfterSeconds": 0.2,
+      "seed": 22611131,
+      "reference": "制作/公共资产/声线/候选/v01/C01/声线试音.wav",
+      "referenceSHA256": "c330ea53d6ed273633bb20f4fdde2a4a6ce5bb56abc076fdcfe1a99ea4803c6d"
+    }
+  ],
+  "settings": {
+    "cfg_value": 2.0,
+    "inference_timesteps": 20,
+    "max_len": 550,
+    "retry_badcase": true,
+    "retry_badcase_max_times": 1
+  },
+  "device": "NVIDIA GeForce RTX 4080",
+  "generatedFile": "丹房夺药-Codex导演试音.wav",
+  "sha256": "887440861a6a757e32590ab5aba94767e798d0e790cafa86e35724e74045602a",
+  "sampleRate": 48000,
+  "durationSeconds": 7.65,
+  "draftStatus": "待听审",
+  "transcriptionCheck": {
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 1.16,
+        "text": "陆雪你这瓶账给我?"
+      },
+      {
+        "start": 1.58,
+        "end": 3.64,
+        "text": "我排了三个月,你等下一炉吧。"
+      },
+      {
+        "start": 4.32,
+        "end": 5.72,
+        "text": "小莫付了,剩下的送你。"
+      },
+      {
+        "start": 5.94,
+        "end": 7.34,
+        "text": "我什么时候答应卖给你了?"
+      }
+    ],
+    "pinyinSequenceRatio": 0.9,
+    "scope": "仅检查文本相符程度，表演待听审"
+  }
+}

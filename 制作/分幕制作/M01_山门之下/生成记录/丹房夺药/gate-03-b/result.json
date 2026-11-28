@@ -1,0 +1,22 @@
+{
+  "shot": "gate-03-b",
+  "width": 1024,
+  "height": 576,
+  "seconds": 7,
+  "seed": 226705,
+  "engine": "FreeVideo / MiniMax H3 / VDN-H3",
+  "promptSha256": "d13ab4ddbcd062e1f5f4d56728efda71730684360ddb2c117d8760fde9010a80",
+  "firstFrame": "gate-03-b-首帧.png",
+  "firstFrameSha256": "c99331183a50dc0d5c8aa22892e6dd591059fbda6ad5a97b5628b1a7899654d4",
+  "startedAt": "2026-11-27T00:47:43+08:00",
+  "finishedAt": "2026-11-27T00:50:32+08:00",
+  "elapsedSeconds": 169.9,
+  "exitCode": 0,
+  "durationSeconds": 7.3,
+  "output": "candidate.mp4",
+  "outputSha256": "bf9c639f1f9f8e5b620a55b8aa8e6f38ef9b670a1e0f48a8a7fd2dbc281de763",
+  "streamTypes": [
+    "video",
+    "audio"
+  ]
+}

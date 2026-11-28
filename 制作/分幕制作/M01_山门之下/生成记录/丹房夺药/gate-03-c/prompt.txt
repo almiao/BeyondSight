@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] A continuous corridor-side eye-level medium two-shot. Lu Xun is on screen left with his left fingers gripping only the fabric of Yan Cheng’s right sleeve. Yan Cheng is on screen right with the already opened celadon bottle in his own right hand. In the first second Yan Cheng presses the open bottle upright into Lu Xun’s open right palm and lets go. Lu Xun catches and holds it steady. Yan Cheng (S2) says without raising his voice: <d>[Chinese] 钱我付了。剩下的送你。</d> Lu Xun lets the cloth loosen and keeps the open bottle in his right hand. His eyes harden as he stays level with Yan Cheng. Lu Xun (S1) answers clearly: <d>[Chinese] 我什么时候答应卖给你了？</d> Finish on Lu Xun’s still face and the one open bottle, with the same counter and five stones in place. While one man speaks, the other man’s lips stay closed. No added speech, subtitle or extra bottles.
+
+overall_soundscape: Coarse fabric tightens once. The bottle meets Lu Xun’s palm with a light contact. Keep a quiet room bed beneath the full lines and allow a short silence after Lu Xun’s question.
+
+non_diegetic_music: N/A

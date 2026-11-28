@@ -1,0 +1,743 @@
+{
+  "model": "k2-fsa/ZipVoice-Dialog-Stereo",
+  "via": "local CUDA, two reference channels, one inference request per TSV row",
+  "source": "故事/山门/新版/M01_山门之下.md",
+  "speakerReferences": {
+    "严承": {
+      "file": "制作/公共资产/声线/候选/v01/C03/声线试音.wav",
+      "text": "你先把东西放这儿。我看一眼，等确认了再走。柜上的那件也留着，晚些时候我来取。",
+      "sha256": "d8d4e6694ef55c62830bb22da39880fb3094475e1cb7eaf06f5b696884c1807a"
+    },
+    "陆寻": {
+      "file": "制作/公共资产/声线/候选/v01/C01/台词试音.wav",
+      "text": "我排了三个月。你等下一炉吧。",
+      "sha256": "1bd1c4a58ba656faaf20843ce203a3706d5e327fef1fd87e2519fa59990a48ff"
+    }
+  },
+  "dialogue": [
+    {
+      "role": "严承",
+      "text": "陆寻，你这瓶让给我。",
+      "direction": "像在确认一件理所当然的事。请叫清名字，放慢半拍，让给我三个字说实。"
+    },
+    {
+      "role": "陆寻",
+      "text": "我排了三个月。你等下一炉吧。",
+      "direction": "压着火，三个月说实，后一小句低而干脆。"
+    },
+    {
+      "role": "严承",
+      "text": "钱我付了。剩下的送你。",
+      "direction": "前一句理所当然说得清楚，中间停一口气，后一句随手打发人。"
+    },
+    {
+      "role": "陆寻",
+      "text": "我什么时候答应卖给你了？",
+      "direction": "听完立刻反问，短促，重音落在答应，句尾停得干脆。"
+    }
+  ],
+  "candidates": {
+    "A1-1": {
+      "target": "[S1]陆寻，你这瓶让给我。",
+      "referenceOrder": [
+        "严承",
+        "陆寻"
+      ],
+      "text": "陆寻，你这瓶让给我。",
+      "settings": {
+        "seed": 2711,
+        "numStep": 16,
+        "guidanceScale": 1.5,
+        "tShift": 0.5,
+        "rawEvaluation": true
+      },
+      "status": "ok",
+      "seconds": 1.5147,
+      "sampleRate": 24000,
+      "sha256": "fd644642ef937735bbd9b1f9d1216706fd57d5a78c5eeb01f417259624598dc2",
+      "channelPeaks": [
+        1.0,
+        0.00075
+      ]
+    },
+    "A2-1": {
+      "target": "[S1]我排了三个月。你等下一炉吧。",
+      "referenceOrder": [
+        "陆寻",
+        "严承"
+      ],
+      "text": "我排了三个月。你等下一炉吧。",
+      "settings": {
+        "seed": 2711,
+        "numStep": 16,
+        "guidanceScale": 1.5,
+        "tShift": 0.5,
+        "rawEvaluation": true
+      },
+      "status": "ok",
+      "seconds": 2.1547,
+      "sampleRate": 24000,
+      "sha256": "915aad995ff13ba46468ba499fb01150465fade9c6b0ceaf0ad78472c890f90e",
+      "channelPeaks": [
+        1.0,
+        0.00055
+      ]
+    },
+    "A3-1": {
+      "target": "[S1]钱我付了。剩下的送你。",
+      "referenceOrder": [
+        "严承",
+        "陆寻"
+      ],
+      "text": "钱我付了。剩下的送你。",
+      "settings": {
+        "seed": 2711,
+        "numStep": 16,
+        "guidanceScale": 1.5,
+        "tShift": 0.5,
+        "rawEvaluation": true
+      },
+      "status": "ok",
+      "seconds": 1.6747,
+      "sampleRate": 24000,
+      "sha256": "d8495415e371caffba9275f23158b771291959a9797c9c2e4fca453bb1df14ae",
+      "channelPeaks": [
+        1.0,
+        0.00038
+      ]
+    },
+    "A4-1": {
+      "target": "[S1]我什么时候答应卖给你了？",
+      "referenceOrder": [
+        "陆寻",
+        "严承"
+      ],
+      "text": "我什么时候答应卖给你了？",
+      "settings": {
+        "seed": 2711,
+        "numStep": 16,
+        "guidanceScale": 1.5,
+        "tShift": 0.5,
+        "rawEvaluation": true
+      },
+      "status": "ok",
+      "seconds": 1.9093,
+      "sampleRate": 24000,
+      "sha256": "ae50f6be7a29b441ba62145df2fd027a813447311be0843c0a0e8422cbb71a68",
+      "channelPeaks": [
+        0.96104,
+        0.00058
+      ]
+    },
+    "B-1": {
+      "target": "[S1]陆寻，你这瓶让给我。[S2]我排了三个月。你等下一炉吧。[S1]钱我付了。剩下的送你。[S2]我什么时候答应卖给你了？",
+      "referenceOrder": [
+        "严承",
+        "陆寻"
+      ],
+      "text": "陆寻，你这瓶让给我。我排了三个月。你等下一炉吧。钱我付了。剩下的送你。我什么时候答应卖给你了？",
+      "settings": {
+        "seed": 2711,
+        "numStep": 16,
+        "guidanceScale": 1.5,
+        "tShift": 0.5,
+        "rawEvaluation": true
+      },
+      "status": "ok",
+      "seconds": 7.2747,
+      "sampleRate": 24000,
+      "sha256": "5d92ff89adb9f042455e7b5ea2c01e5dac84c748e1f36b4b510b1e036991a310",
+      "channelPeaks": [
+        1.0,
+        1.0
+      ]
+    },
+    "A3-2": {
+      "target": "[S1]钱我付了。剩下的送你。",
+      "referenceOrder": [
+        "严承",
+        "陆寻"
+      ],
+      "text": "钱我付了。剩下的送你。",
+      "settings": {
+        "seed": 2721,
+        "numStep": 16,
+        "guidanceScale": 1.5,
+        "tShift": 0.5,
+        "rawEvaluation": true,
+        "randomStreamRow": 0
+      },
+      "status": "ok",
+      "seconds": 1.6747,
+      "sampleRate": 24000,
+      "sha256": "e19f797fc3c0e22f2b47dd9af2fd1ca7c11ab68fa844bc8cee60a98f2fce5f1a",
+      "channelPeaks": [
+        1.0,
+        0.00446
+      ]
+    },
+    "A3-3": {
+      "target": "[S1]钱我付了。剩下的送你。",
+      "referenceOrder": [
+        "严承",
+        "陆寻"
+      ],
+      "text": "钱我付了。剩下的送你。",
+      "settings": {
+        "seed": 2721,
+        "numStep": 16,
+        "guidanceScale": 1.5,
+        "tShift": 0.5,
+        "rawEvaluation": true,
+        "randomStreamRow": 1
+      },
+      "status": "ok",
+      "seconds": 1.6747,
+      "sampleRate": 24000,
+      "sha256": "aec7a81b7fe8cfa78cba41fcd05095936afad41dde35ad9acd063bfe1f431d6e",
+      "channelPeaks": [
+        1.0,
+        0.00038
+      ]
+    }
+  },
+  "status": "ready for listening",
+  "earlierAttempt": "MOSS-TTSD 两次本机装载或推理耗时超出试听需要，改用更轻的 ZipVoice-Dialog-Stereo。",
+  "candidateLicense": "CC BY-NC，内部试听",
+  "edit": {
+    "picture": {
+      "fromFrameInclusive": 288,
+      "toFrameExclusive": 953,
+      "frames": 665,
+      "fps": 24,
+      "seconds": 27.70833,
+      "sharedVideoSha256": "186a35449c94ff36bdb9ed9a8d901c61cbe01fba4a3a096dc3dc211f03a3977a"
+    },
+    "sharedSound": {
+      "sourceAmbience": "原粗剪 20.166667 至 30.000 秒的动作段，降电平",
+      "ceramic": {
+        "license": "CC0",
+        "source": "https://freesound.org/people/kessir/sounds/264757/",
+        "publicPreview": "https://cdn.freesound.org/previews/264/264757_4521595-hq.mp3",
+        "clipIn": 9.37
+      },
+      "fabric": {
+        "license": "CC0",
+        "source": "https://freesound.org/people/Mediasaur/sounds/789038/",
+        "publicPreview": "https://cdn.freesound.org/previews/789/789038_10164671-hq.mp3"
+      },
+      "cues": [
+        {
+          "name": "瓶身被碰",
+          "at": 8.47,
+          "gainPeak": 0.069
+        },
+        {
+          "name": "拔塞时的轻响",
+          "at": 12.55,
+          "gainPeak": 0.037
+        },
+        {
+          "name": "抓住衣袖",
+          "at": 17.94,
+          "gainPeak": 0.064
+        },
+        {
+          "name": "瓶底触到手掌",
+          "at": 18.55,
+          "gainPeak": 0.061
+        },
+        {
+          "name": "松手的衣料",
+          "at": 19.25,
+          "gainPeak": 0.031
+        }
+      ]
+    },
+    "cutsFromJointRecording": [
+      0.0,
+      2.015,
+      3.95,
+      5.715,
+      7.275
+    ],
+    "rule": "两版同一画面和对白入点。整场版一次生成，进剪辑时按声画位置对齐，因此画面版间隔包含剪辑节奏。原声保留以核对生成的自然停连。",
+    "A": {
+      "file": "制作/分幕制作/M01_山门之下/剪辑/丹房夺药-配音对照/A-逐句合成.mp4",
+      "sha256": "31d91ba81ade26cf2b0084abeff8074b8894c13576ca3a0d4d45ef03489295d3",
+      "speechPlacements": [
+        {
+          "start": 1.72,
+          "speechSeconds": 1.445,
+          "tempo": 1.0
+        },
+        {
+          "start": 4.68,
+          "speechSeconds": 2.07,
+          "tempo": 1.0
+        },
+        {
+          "start": 21.0,
+          "speechSeconds": 1.515,
+          "tempo": 1.0
+        },
+        {
+          "start": 25.64,
+          "speechSeconds": 1.35,
+          "tempo": 1.0
+        }
+      ],
+      "dialogueLoudness": {
+        "integrated": -20.0,
+        "truePeak": -4.8
+      },
+      "mixLoudness": {
+        "integrated": -17.2,
+        "truePeak": -4.8
+      },
+      "voiceGainDb": -5.3
+    },
+    "B": {
+      "file": "制作/分幕制作/M01_山门之下/剪辑/丹房夺药-配音对照/B-整场合成.mp4",
+      "sha256": "48be2ab846b028f7866154f0029e2f175e919857187cc6c2d44a45dd8d7f40c0",
+      "speechPlacements": [
+        {
+          "start": 1.72,
+          "speechSeconds": 1.555,
+          "tempo": 1.0
+        },
+        {
+          "start": 4.68,
+          "speechSeconds": 1.86,
+          "tempo": 1.0
+        },
+        {
+          "start": 21.0,
+          "speechSeconds": 1.62,
+          "tempo": 1.0
+        },
+        {
+          "start": 25.64,
+          "speechSeconds": 1.28,
+          "tempo": 1.0
+        }
+      ],
+      "dialogueLoudness": {
+        "integrated": -20.0,
+        "truePeak": -5.5
+      },
+      "mixLoudness": {
+        "integrated": -17.2,
+        "truePeak": -5.4
+      },
+      "voiceGainDb": -2.9
+    },
+    "verification": {
+      "videoStreamSha256Both": "a51f5128496110198f7a647803aa54caaa6f942b474912bf3d2c269143c827fa",
+      "differentAudioBitstreams": true,
+      "bothDecoded": true,
+      "audioTrackSeconds": 27.708
+    }
+  },
+  "selected": {
+    "A": [
+      "A1-1",
+      "A2-1",
+      "A3-2",
+      "A4-1"
+    ],
+    "B": "B-1",
+    "asr": {
+      "A1-1": {
+        "rate": 1.0,
+        "transcript": "陆寻你这平让给我",
+        "words": [
+          [
+            0.0,
+            0.24,
+            "陆"
+          ],
+          [
+            0.24,
+            0.44,
+            "寻,"
+          ],
+          [
+            0.64,
+            0.72,
+            "你"
+          ],
+          [
+            0.72,
+            0.82,
+            "这"
+          ],
+          [
+            0.82,
+            0.94,
+            "平"
+          ],
+          [
+            0.94,
+            1.06,
+            "让"
+          ],
+          [
+            1.06,
+            1.3,
+            "给我。"
+          ]
+        ]
+      },
+      "A2-1": {
+        "rate": 1.0,
+        "transcript": "我排了三个月你等下一炉吧",
+        "words": [
+          [
+            0.0,
+            0.2,
+            "我"
+          ],
+          [
+            0.2,
+            0.34,
+            "排"
+          ],
+          [
+            0.34,
+            0.48,
+            "了"
+          ],
+          [
+            0.48,
+            0.62,
+            "三"
+          ],
+          [
+            0.62,
+            0.74,
+            "个"
+          ],
+          [
+            0.74,
+            0.9,
+            "月,"
+          ],
+          [
+            1.14,
+            1.36,
+            "你"
+          ],
+          [
+            1.36,
+            1.46,
+            "等"
+          ],
+          [
+            1.46,
+            1.7,
+            "下一"
+          ],
+          [
+            1.7,
+            1.84,
+            "炉"
+          ],
+          [
+            1.84,
+            2.0,
+            "吧。"
+          ]
+        ]
+      },
+      "A3-2": {
+        "rate": 1.0,
+        "transcript": "钱我付了剩下的送你",
+        "words": [
+          [
+            0.0,
+            0.22,
+            "钱"
+          ],
+          [
+            0.22,
+            0.4,
+            "我"
+          ],
+          [
+            0.4,
+            0.52,
+            "付"
+          ],
+          [
+            0.52,
+            0.66,
+            "了,"
+          ],
+          [
+            0.86,
+            1.0,
+            "剩"
+          ],
+          [
+            1.0,
+            1.12,
+            "下"
+          ],
+          [
+            1.12,
+            1.2,
+            "的"
+          ],
+          [
+            1.2,
+            1.32,
+            "送"
+          ],
+          [
+            1.32,
+            1.52,
+            "你。"
+          ]
+        ]
+      },
+      "A4-1": {
+        "rate": 1.0,
+        "transcript": "我什么时候答应卖给你了",
+        "words": [
+          [
+            0.4,
+            0.68,
+            "我"
+          ],
+          [
+            0.68,
+            0.86,
+            "什么"
+          ],
+          [
+            0.86,
+            1.06,
+            "时候"
+          ],
+          [
+            1.06,
+            1.22,
+            "答"
+          ],
+          [
+            1.22,
+            1.34,
+            "应"
+          ],
+          [
+            1.34,
+            1.48,
+            "卖"
+          ],
+          [
+            1.48,
+            1.58,
+            "给"
+          ],
+          [
+            1.58,
+            1.7,
+            "你"
+          ],
+          [
+            1.7,
+            1.8,
+            "了?"
+          ]
+        ]
+      },
+      "B-1": {
+        "rate": 1.0,
+        "transcript": "陆寻你这平让给我我排了三个月你等下一炉吧钱我付了剩下的送你我什么时候答应卖给你了",
+        "words": [
+          [
+            0.32,
+            0.6,
+            "陆"
+          ],
+          [
+            0.6,
+            0.8,
+            "寻,"
+          ],
+          [
+            0.98,
+            1.18,
+            "你"
+          ],
+          [
+            1.18,
+            1.34,
+            "这"
+          ],
+          [
+            1.34,
+            1.46,
+            "平"
+          ],
+          [
+            1.46,
+            1.6,
+            "让"
+          ],
+          [
+            1.6,
+            1.86,
+            "给我,"
+          ],
+          [
+            2.0,
+            2.12,
+            "我"
+          ],
+          [
+            2.12,
+            2.24,
+            "排"
+          ],
+          [
+            2.24,
+            2.34,
+            "了"
+          ],
+          [
+            2.34,
+            2.48,
+            "三"
+          ],
+          [
+            2.48,
+            2.6,
+            "个"
+          ],
+          [
+            2.6,
+            2.74,
+            "月,"
+          ],
+          [
+            3.1,
+            3.14,
+            "你"
+          ],
+          [
+            3.14,
+            3.26,
+            "等"
+          ],
+          [
+            3.26,
+            3.5,
+            "下一"
+          ],
+          [
+            3.5,
+            3.66,
+            "炉"
+          ],
+          [
+            3.66,
+            3.8,
+            "吧,"
+          ],
+          [
+            3.98,
+            4.12,
+            "钱"
+          ],
+          [
+            4.12,
+            4.28,
+            "我"
+          ],
+          [
+            4.28,
+            4.42,
+            "付"
+          ],
+          [
+            4.42,
+            4.58,
+            "了,"
+          ],
+          [
+            4.88,
+            5.02,
+            "剩"
+          ],
+          [
+            5.02,
+            5.14,
+            "下"
+          ],
+          [
+            5.14,
+            5.22,
+            "的"
+          ],
+          [
+            5.22,
+            5.34,
+            "送"
+          ],
+          [
+            5.34,
+            5.54,
+            "你,"
+          ],
+          [
+            5.84,
+            5.98,
+            "我"
+          ],
+          [
+            5.98,
+            6.14,
+            "什么"
+          ],
+          [
+            6.14,
+            6.32,
+            "时候"
+          ],
+          [
+            6.32,
+            6.46,
+            "答"
+          ],
+          [
+            6.46,
+            6.58,
+            "应"
+          ],
+          [
+            6.58,
+            6.72,
+            "卖"
+          ],
+          [
+            6.72,
+            6.82,
+            "给"
+          ],
+          [
+            6.82,
+            6.94,
+            "你"
+          ],
+          [
+            6.94,
+            7.06,
+            "了。"
+          ]
+        ]
+      }
+    }
+  }
+}

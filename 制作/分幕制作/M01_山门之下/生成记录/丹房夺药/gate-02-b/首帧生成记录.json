@@ -1,0 +1,20 @@
+{
+  "asset": "gate-02-b",
+  "provider": "OpenAI ImageGen",
+  "file": "gate-02-b-首帧.png",
+  "sha256": "a60015022efaa4da57a1db61e2e852ea515ca644896fb948ad427dc2ff2f2c6e",
+  "inputs": [
+    {
+      "path": "制作/分幕制作/M01_山门之下/生成记录/丹房夺药/gate-02-a/gate-02-a-首帧.png",
+      "sha256": "70130821805cd59c6d94b8a0ec105c28150e4aa6b0fe5bfbd04204a4b12f8bc5"
+    },
+    {
+      "path": "制作/公共资产/参考图/C03/front/候选-可灵4-c844fd38eb.png",
+      "sha256": "023371a81d456f103c825f246679a129c1bd6b56c2765a828c50677f34e723f6"
+    },
+    {
+      "path": "制作/公共资产/参考图/C01/front/候选-可灵4-dc68c4bb4e.png",
+      "sha256": "114e10f42ebf87362e17d0e414efd94cebff1dcf522fa715cca8da6d476b7a68"
+    }
+  ]
+}
