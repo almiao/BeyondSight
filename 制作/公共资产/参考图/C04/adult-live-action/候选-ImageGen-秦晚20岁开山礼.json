@@ -1,0 +1,13 @@
+{
+  "asset": "C04",
+  "view": "adult-live-action",
+  "provider": "OpenAI ImageGen",
+  "status": "candidate",
+  "file": "候选-ImageGen-秦晚20岁开山礼.png",
+  "prompt": "提示词.md",
+  "promptCommit": "c030ee0589627ccfe9c1210da7e8f4ddd747da79",
+  "promptSha256": "22fd71ec0a610d0e9dd2e62d1ff3f437e0421d2ee6f50a293692485444f43607",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "8efbdfbafb71143c6f0f7aa229edba12634ffce6851402a9cd67142d34d63bbf"
+}

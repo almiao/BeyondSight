@@ -1,0 +1,16 @@
+{
+  "asset": "C03",
+  "view": "front",
+  "provider": "Kling MCP",
+  "model": "kling-image-v4_0",
+  "generationId": "AffLmmbb9oh6o5PJ8fCzUWnhE8x-rqXcW0AufUs2VV9uHEeD0YfXf2LaZAtWXwXCm8katXTe",
+  "credits": 4,
+  "prompt": "提示词.md",
+  "promptSha256": "e8891e4a096bad935833519cd1999c76333e65ec1b23d3a7e1617c6db53ce100",
+  "requestedResolution": "2k",
+  "requestedAspectRatio": "3:4",
+  "width": 1760,
+  "height": 2336,
+  "file": "候选-可灵4-c844fd38eb.png",
+  "sha256": "023371a81d456f103c825f246679a129c1bd6b56c2765a828c50677f34e723f6"
+}

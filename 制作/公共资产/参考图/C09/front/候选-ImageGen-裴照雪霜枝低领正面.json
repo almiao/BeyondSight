@@ -1,0 +1,12 @@
+{
+  "asset": "C09",
+  "view": "front",
+  "provider": "OpenAI ImageGen",
+  "status": "candidate",
+  "file": "候选-ImageGen-裴照雪霜枝低领正面.png",
+  "prompt": "提示词.md",
+  "promptSha256": "ecff2828d8a91f529f6f459208e9c7dba715089923002296abac1d86010c4c3a",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "8fff4e0151a398d00b0d9b5538b5159808047623067aabcb4c21c53e7a3038f5"
+}

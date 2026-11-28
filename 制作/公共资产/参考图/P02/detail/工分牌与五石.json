@@ -1,0 +1,11 @@
+{
+  "asset": "P02",
+  "view": "detail",
+  "provider": "OpenAI ImageGen",
+  "status": "candidate",
+  "file": "工分牌与五石.png",
+  "generationId": "exec-40f480cb-a6c1-4f68-8dfb-caf55cfd4ceb",
+  "width": 1448,
+  "height": 1086,
+  "sha256": "c7b1ac681d10462c3a3200f82114b82a5fd6c9e87e228d03f18ad4615e694ec6"
+}

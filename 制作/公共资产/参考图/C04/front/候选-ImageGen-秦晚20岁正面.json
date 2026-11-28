@@ -1,0 +1,12 @@
+{
+  "asset": "C04",
+  "view": "front",
+  "provider": "OpenAI ImageGen",
+  "status": "candidate",
+  "file": "候选-ImageGen-秦晚20岁正面.png",
+  "prompt": "提示词.md",
+  "promptSha256": "c75b682936e0186c74912db2316c6f9f62fcdf1efaf33489f4bd2098d0d74b2a",
+  "width": 1086,
+  "height": 1448,
+  "sha256": "6b7cf8352aaae4a46aed485829826af8281f770839640a3fc592209794148140"
+}

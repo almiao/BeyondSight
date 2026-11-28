@@ -1,0 +1,16 @@
+{
+  "asset": "C08",
+  "view": "medic",
+  "provider": "Kling MCP",
+  "model": "kling-image-v4_0",
+  "generationId": "ASIrT5XqMgvchhFNE8nxSMzqo-DN-MY1jdyFK32ygPI9QOK2Dhw-6-TXnwKyc4v6N_q0aXlc",
+  "credits": 4,
+  "prompt": "提示词.md",
+  "promptSha256": "e2a20650e6335633056e17b0b8de506a4738374eec4771393be29ddf964c75db",
+  "requestedResolution": "2k",
+  "requestedAspectRatio": "3:4",
+  "width": 1760,
+  "height": 2336,
+  "file": "候选-可灵4-c395076a70.png",
+  "sha256": "4bf59dfc5ba4c9affb2e09733d51acd9450c47a68b27e962dad0f12737129ab1"
+}

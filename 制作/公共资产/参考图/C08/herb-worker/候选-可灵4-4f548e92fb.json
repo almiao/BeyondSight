@@ -1,0 +1,16 @@
+{
+  "asset": "C08",
+  "view": "herb-worker",
+  "provider": "Kling MCP",
+  "model": "kling-image-v4_0",
+  "generationId": "AXunzZ6WOVuv90h-HZaMwJLD9Fd3d492TW5tvUV1aZ9_ucHrAfJASeRZymZpbLlxeKzc0kfc",
+  "credits": 4,
+  "prompt": "提示词.md",
+  "promptSha256": "9503d3bbc35ec8130fbea65e6113d1465ca675c7fd449ebc62bb3c6c334c5f48",
+  "requestedResolution": "2k",
+  "requestedAspectRatio": "3:4",
+  "width": 1760,
+  "height": 2336,
+  "file": "候选-可灵4-4f548e92fb.png",
+  "sha256": "ea59ebd2492a994b8052e378f94cd7a3d9642f6f114a72c98556b54c30ac9282"
+}
