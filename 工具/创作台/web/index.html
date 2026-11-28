@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>见仙创作台</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div>
+      <h1>见仙创作台</h1>
+      <p>《山门》剧本与制作进度</p>
+    </div>
+    <button type="button" id="refresh" hidden>刷新进度</button>
+  </header>
+  <main>
+    <nav id="navigation" aria-label="创作台" hidden>
+      <button type="button" id="show-overview" aria-pressed="true">分幕进度</button>
+      <button type="button" id="show-assets" aria-pressed="false">资产管理</button>
+    </nav>
+    <p id="notice" role="status">正在读取仓库资料…</p>
+    <section id="overview" hidden>
+      <dl class="stats" id="stats"></dl>
+      <div class="workspace">
+        <section aria-labelledby="acts-title">
+          <h2 id="acts-title">分幕进度</h2>
+          <p class="muted">阶段状态依据仓库中已存在的资料。审稿状态见全剧联合审核。</p>
+          <div id="acts"></div>
+        </section>
+        <aside aria-labelledby="shared-title">
+          <h2 id="shared-title">全剧资料</h2>
+          <div id="shared"></div>
+        </aside>
+      </div>
+    </section>
+    <section id="assets-page" hidden>
+      <header class="asset-heading">
+        <h2>《山门》资产管理</h2>
+        <p class="muted">按角色、场景和道具整理分角度提示词与候选图。</p>
+      </header>
+      <p id="asset-load-error" role="status" hidden></p>
+      <div class="asset-layout">
+        <aside id="asset-list" aria-label="资产列表"></aside>
+        <section class="asset-detail" id="asset-detail" aria-label="资产详情" hidden>
+          <header>
+            <div>
+              <h3 id="asset-title"></h3>
+              <p class="muted" id="asset-description"></p>
+            </div>
+            <button type="button" id="asset-source">查看设定原文</button>
+          </header>
+          <div id="angles" aria-label="视角"></div>
+          <div class="asset-workspace">
+            <section>
+              <h3><label for="asset-prompt">图片提示词</label></h3>
+              <textarea id="asset-prompt" rows="10" spellcheck="false" placeholder="填写这个角度的提示词"></textarea>
+              <div class="asset-actions">
+                <button type="button" id="save-prompt">保存提示词</button>
+                <button type="button" id="copy-prompt">复制</button>
+              </div>
+            </section>
+            <section>
+              <div class="gallery-heading">
+                <h3>候选图</h3>
+                <button type="button" id="upload-image">上传图片</button>
+                <input type="file" id="image-file" accept="image/png,image/jpeg,image/webp" multiple hidden>
+              </div>
+              <div id="asset-gallery"></div>
+            </section>
+          </div>
+          <p id="asset-notice" role="status"></p>
+        </section>
+      </div>
+    </section>
+  </main>
+  <dialog id="reader" aria-labelledby="doc-title">
+    <header>
+      <div>
+        <h2 id="doc-title"></h2>
+        <p id="doc-path" class="muted"></p>
+      </div>
+      <button type="button" id="close">关闭</button>
+    </header>
+    <p id="doc-status" role="status"></p>
+    <pre id="preview" tabindex="0"></pre>
+    <textarea id="editor" aria-label="Markdown 原文" spellcheck="false" hidden></textarea>
+    <footer>
+      <button type="button" id="edit" hidden>编辑原文</button>
+      <button type="button" id="save" hidden>保存到仓库</button>
+      <button type="button" id="cancel" hidden>取消编辑</button>
+    </footer>
+  </dialog>
+</body>
+</html>
