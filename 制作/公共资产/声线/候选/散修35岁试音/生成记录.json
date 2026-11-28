@@ -1,0 +1,22 @@
+{
+  "model": "OpenBMB/VoxCPM2",
+  "mode": "local text-only voice design",
+  "device": "NVIDIA GeForce RTX 4080",
+  "settings": {
+    "cfg_value": 2.0,
+    "inference_timesteps": 20,
+    "max_len": 750,
+    "retry_badcase": true,
+    "retry_badcase_max_times": 1
+  },
+  "seed": 22611745,
+  "direction": "男性，35岁，修仙散修，性格沉稳内敛，音高中低，声线浑厚偏哑，发声有气息感，语速慢，情绪中性自然，无音乐/音效/环境音/混响，干净干声",
+  "text": "修行千年，不过求一个长生，这世间因果，我早已看淡",
+  "modelText": "(男性，35岁，修仙散修，性格沉稳内敛，音高中低，声线浑厚偏哑，发声有气息感，语速慢，情绪中性自然，无音乐/音效/环境音/混响，干净干声)修行千年，不过求一个长生，这世间因果，我早已看淡",
+  "audio": "散修35岁-VoxCPM2.wav",
+  "sampleRate": 48000,
+  "seconds": 6.88,
+  "processingSeconds": 22.25,
+  "outputGain": 1.0,
+  "sha256": "7ed35545018d08e8fe5f0ef919fc49507bd0c66ea9617876bfe5fe6e6f5b1326"
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "name": "v03 C 本嗓（明直武戏青年）",
+    "path": "F:/BeyondSight/制作/公共资产/声线/候选/v03/C01/C/本嗓.wav",
+    "seconds": 5.12,
+    "f0Hz": 172.7,
+    "rough30to90": 0.044,
+    "presence2k4kDb": -2.5,
+    "grain4k10kDb": -12.3,
+    "air10k16kDb": -28.4,
+    "flatness2k5k": 0.243,
+    "centroidHz": 1207
+  },
+  {
+    "name": "v03 A 本嗓（朴直外谷青年）",
+    "path": "F:/BeyondSight/制作/公共资产/声线/候选/v03/C01/A/本嗓.wav",
+    "seconds": 6.72,
+    "f0Hz": 180.5,
+    "rough30to90": 0.016,
+    "presence2k4kDb": 0.7,
+    "grain4k10kDb": -16.9,
+    "air10k16kDb": -26.3,
+    "flatness2k5k": 0.227,
+    "centroidHz": 1651
+  },
+  {
+    "name": "v01 C01 本嗓（第一轮陆寻）",
+    "path": "F:/BeyondSight/制作/公共资产/声线/候选/v01/C01/声线试音.wav",
+    "seconds": 5.92,
+    "f0Hz": 122.1,
+    "rough30to90": 0.03,
+    "presence2k4kDb": -8.7,
+    "grain4k10kDb": -20.2,
+    "air10k16kDb": -32.0,
+    "flatness2k5k": 0.277,
+    "centroidHz": 450
+  }
+]

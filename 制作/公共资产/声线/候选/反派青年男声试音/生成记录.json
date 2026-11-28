@@ -1,0 +1,23 @@
+{
+  "model": "OpenBMB/VoxCPM2",
+  "mode": "local text-only voice design, all four lines synthesized together",
+  "device": "NVIDIA GeForce RTX 4080",
+  "settings": {
+    "cfg_value": 2.0,
+    "inference_timesteps": 20,
+    "max_len": 750,
+    "retry_badcase": true,
+    "retry_badcase_max_times": 1
+  },
+  "seed": 22611746,
+  "direction": "青年男声，反派，26–30岁，中低音色，声线偏薄带气声，语速不急不缓，语气慵懒从容，常带似笑非笑的意味，尾音轻微拖长，情绪藏而不露，偶有危险的低笑。",
+  "text": "月底前还你。\n我排了三个月。你等下一炉吧。\n我什么时候答应卖给你了？\n严承！我们还没过去！",
+  "modelText": "(青年男声，反派，26–30岁，中低音色，声线偏薄带气声，语速不急不缓，语气慵懒从容，常带似笑非笑的意味，尾音轻微拖长，情绪藏而不露，偶有危险的低笑。)月底前还你。\n我排了三个月。你等下一炉吧。\n我什么时候答应卖给你了？\n严承！我们还没过去！",
+  "audio": "反派青年男声-VoxCPM2.wav",
+  "sampleRate": 48000,
+  "seconds": 12.8,
+  "processingSeconds": 59.0,
+  "comparisonRecord": "制作/公共资产/声线/候选/少年男声试音/生成记录.json",
+  "outputGain": 1.0,
+  "sha256": "046e1b9661820358d4e63477a9be8cc448d8cf2c97a698181fdc9d42ffc15214"
+}

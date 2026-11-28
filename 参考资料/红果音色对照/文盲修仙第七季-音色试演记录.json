@@ -1,0 +1,44 @@
+{
+  "source": "https://hongguoduanju.com/player/7709114780467858456",
+  "sourceMaterial": "红果公开的 360p 约 10 秒片段",
+  "reference": "文盲修仙第七季-陈极-人声参考.wav",
+  "referenceSha256": "4332c985fb0b76408c340c855a431e3f045d643a8aa7895809cd63e8c8979387",
+  "referenceProcessing": "UVR5 HP2_all_vocals 分离人声，转单声道",
+  "model": "OpenBMB/VoxCPM2",
+  "device": "NVIDIA GeForce RTX 4080",
+  "settings": {
+    "cfg_value": 2.0,
+    "inference_timesteps": 20,
+    "max_len": 550,
+    "retry_badcase": true,
+    "retry_badcase_max_times": 1
+  },
+  "lines": [
+    {
+      "text": "三个月前，你断我灵脉，毁我修为。",
+      "direction": "压抑着怒意，声音低沉微沙，克制而坚定",
+      "seed": 271127,
+      "start": 0.0,
+      "seconds": 3.36
+    },
+    {
+      "text": "严承，你可还记得这句话？",
+      "direction": "略停，声音逐渐锐利",
+      "seed": 271128,
+      "start": 3.78,
+      "seconds": 2.24
+    },
+    {
+      "text": "裴师姐，不必担心。",
+      "direction": "气息逐渐平复，声音自然放柔",
+      "seed": 271129,
+      "start": 6.44,
+      "seconds": 3.04
+    }
+  ],
+  "file": "陈极音色试演-陆寻台词-VoxCPM2.wav",
+  "sampleRate": 48000,
+  "sha256": "2ae80a5b31e161b67daf376f21fa554b3793b89058af1878d5bc0e5539218105",
+  "seconds": 9.48,
+  "whisperTinyCheck": "咱個月前你賺我零萬回我休一延長你可還記得這句話沒事解不必擔心"
+}

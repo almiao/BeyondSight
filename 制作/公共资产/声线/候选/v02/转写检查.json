@@ -1,0 +1,38 @@
+{
+  "C04/base": {
+    "expected": "你不是刚才赢了石靶吗？怎么一跟人打就输了？",
+    "asrText": "你不是刚才赢了十把吗?怎么一个人打就输了?",
+    "pinyinSequenceRatio": 0.947,
+    "audioSha256": "9dec021d0659727380e379d555e1031487efeda532cb2d41039c0996f68244c7"
+  },
+  "C05/base": {
+    "expected": "对。你们俩总算有一回不是来找我包扎的。",
+    "asrText": "对,你们俩总算有一回,不是来找我包扎的。",
+    "pinyinSequenceRatio": 1.0,
+    "audioSha256": "55abcfb666ca898adfaa3d10bd06afb4a068eab862af4e82ffe0d77984485965"
+  },
+  "C09/base": {
+    "expected": "对得上。把你看到的那一段留下，署自己的名。",
+    "asrText": "对得上,把你看到的那一段留下,数自己的名。",
+    "pinyinSequenceRatio": 1.0,
+    "audioSha256": "83a5baa868720e02f5f359069208dcf9527099890633debadca3183f5a843c7a"
+  },
+  "C04/scene": {
+    "expected": "下回开山礼，站高点。我要你看清那最后一环。",
+    "asrText": "下回开山里,站高点,我要你看清那最后一环。",
+    "pinyinSequenceRatio": 1.0,
+    "audioSha256": "efcdaafcf38806d1c92da592c6864f9c95e213fd6e1561d7acf451804e5aa6c0"
+  },
+  "C05/scene": {
+    "expected": "少的就是这味赤纹芝。药能让你多练几回，第三息还得你自己接上。",
+    "asrText": "少的就是这位赤文芝,要能让你多练几回,第三息还得你自己接上。",
+    "pinyinSequenceRatio": 1.0,
+    "audioSha256": "faaccc273178da69fdc0bbe9d76c2d756e67159c03c22099d404b31493c86f92"
+  },
+  "C09/scene": {
+    "expected": "好。你留在这，剩下的我来。",
+    "asrText": "好,你留在这儿,剩下的我来。",
+    "pinyinSequenceRatio": 0.952,
+    "audioSha256": "c6f5f7df84cf22ca2e2666aa7d8d4eac55c28fd85e5cf0f9084aa707a1b85367"
+  }
+}

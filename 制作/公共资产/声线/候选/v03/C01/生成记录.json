@@ -1,0 +1,413 @@
+{
+  "model": "OpenBMB/VoxCPM2",
+  "weights": "E:\\AIComedyRuntime\\voice\\models\\VoxCPM2",
+  "device": "NVIDIA GeForce RTX 4080",
+  "loadSeconds": 37.38,
+  "source": "故事/山门/新版/M01_山门之下.md",
+  "samplePurpose": "陆寻古装剧独立选角与同声线逐句试演",
+  "status": "candidates awaiting casting approval",
+  "takes": {
+    "旧本嗓-新演法": {
+      "file": "旧本嗓-新演法.wav",
+      "name": "固定旧参考声线，仅调整丹房演法",
+      "text": "我排了三个月。你等下一炉吧。",
+      "instruction": "古装正剧中守着自己刚领到的封瓶，当面回绝同门。把三个月说实，停短半拍。第二句一口气说完，吧自然往下收，礼数还在。",
+      "modelText": "(古装正剧中守着自己刚领到的封瓶，当面回绝同门。把三个月说实，停短半拍。第二句一口气说完，吧自然往下收，礼数还在。)我排了三个月。你等下一炉吧。",
+      "seed": 227800,
+      "settings": {
+        "cfg_value": 2.0,
+        "inference_timesteps": 20,
+        "max_len": 1200,
+        "retry_badcase": true,
+        "retry_badcase_max_times": 1
+      },
+      "sourceLines": [
+        33
+      ],
+      "seconds": 2.08,
+      "sampleRate": 48000,
+      "durationToGenerateSeconds": 22.69,
+      "outputGain": 1.0,
+      "sha256": "7565c3b2d942d43294a7911ca0cf4b2868faf0bedf43c5ec875b15827b72eabe",
+      "reference": "制作/公共资产/声线/候选/v01/C01/声线试音.wav",
+      "referenceSHA256": "c330ea53d6ed273633bb20f4fdde2a4a6ce5bb56abc076fdcfe1a99ea4803c6d"
+    },
+    "A/本嗓": {
+      "file": "A/本嗓.wav",
+      "name": "朴直外谷青年",
+      "text": "先把凭条收好。药没炼出来，还得等。这株叶背有三道赤纹，是不是你要的？",
+      "instruction": "古装正剧里的青年山门杂役，二十岁出头，普通话近讲干声。中低音有扎实音芯，短实声带一点天然粗粝，字头明白，末字稳稳落下。跟同伴交代手里的东西，口气有朴直的亲近感，短句一组一组给出去，气息自然。",
+      "modelText": "(古装正剧里的青年山门杂役，二十岁出头，普通话近讲干声。中低音有扎实音芯，短实声带一点天然粗粝，字头明白，末字稳稳落下。跟同伴交代手里的东西，口气有朴直的亲近感，短句一组一组给出去，气息自然。)先把凭条收好。药没炼出来，还得等。这株叶背有三道赤纹，是不是你要的？",
+      "seed": 22611701,
+      "settings": {
+        "cfg_value": 2.0,
+        "inference_timesteps": 20,
+        "max_len": 750,
+        "retry_badcase": true,
+        "retry_badcase_max_times": 1
+      },
+      "sourceLines": [
+        137,
+        150
+      ],
+      "seconds": 6.72,
+      "sampleRate": 48000,
+      "durationToGenerateSeconds": 7.66,
+      "outputGain": 1.0,
+      "sha256": "dd2106866d29967979c9eadcc180320441894f842ed590d41c45b01bd0a5d577"
+    },
+    "A/01-还工分": {
+      "file": "A/01-还工分.wav",
+      "name": "朴直外谷青年",
+      "text": "月底前还你。",
+      "instruction": "接过同伴周野递来的工分牌，挨近对方说。月底说清期限，还你轻而笃定，最后一个字贴着对方落下来。",
+      "modelText": "(接过同伴周野递来的工分牌，挨近对方说。月底说清期限，还你轻而笃定，最后一个字贴着对方落下来。)月底前还你。",
+      "seed": 22611800,
+      "settings": {
+        "cfg_value": 2.0,
+        "inference_timesteps": 20,
+        "max_len": 750,
+        "retry_badcase": true,
+        "retry_badcase_max_times": 1
+      },
+      "sourceLines": [
+        24
+      ],
+      "seconds": 1.44,
+      "sampleRate": 48000,
+      "durationToGenerateSeconds": 1.67,
+      "outputGain": 1.0,
+      "sha256": "e1278f68a37946eae7616a1a1c47e063bf77531d09c0abb82a8b236b87e7cef6",
+      "reference": "制作/公共资产/声线/候选/v03/C01/A/本嗓.wav",
+      "referenceSHA256": "dd2106866d29967979c9eadcc180320441894f842ed590d41c45b01bd0a5d577"
+    },
+    "A/02-丹房拒绝": {
+      "file": "A/02-丹房拒绝.wav",
+      "name": "朴直外谷青年",
+      "text": "我排了三个月。你等下一炉吧。",
+      "instruction": "古装正剧中守着自己刚领到的封瓶，当面回绝同门。把三个月说实，停短半拍。第二句一口气说完，吧自然往下收，礼数还在。",
+      "modelText": "(古装正剧中守着自己刚领到的封瓶，当面回绝同门。把三个月说实，停短半拍。第二句一口气说完，吧自然往下收，礼数还在。)我排了三个月。你等下一炉吧。",
+      "seed": 22611801,
+      "settings": {
+        "cfg_value": 2.0,
+        "inference_timesteps": 20,
+        "max_len": 750,
+        "retry_badcase": true,
+        "retry_badcase_max_times": 1
+      },
+      "sourceLines": [
+        33
+      ],
+      "seconds": 2.56,
+      "sampleRate": 48000,
+      "durationToGenerateSeconds": 2.91,
+      "outputGain": 1.0,
+      "sha256": "0ffc0517b47b4fcaba9e0af7a62a427bba643888d5fb21194e0b0854afa623f2",
+      "reference": "制作/公共资产/声线/候选/v03/C01/A/本嗓.wav",
+      "referenceSHA256": "dd2106866d29967979c9eadcc180320441894f842ed590d41c45b01bd0a5d577"
+    },
+    "A/03-丹房追问": {
+      "file": "A/03-丹房追问.wav",
+      "name": "朴直外谷青年",
+      "text": "我什么时候答应卖给你了？",
+      "instruction": "严承已经夺药喝下。听到送你便接上，什么和时候一带而过，答应两个字顶住对方。问得紧，句尾低收。",
+      "modelText": "(严承已经夺药喝下。听到送你便接上，什么和时候一带而过，答应两个字顶住对方。问得紧，句尾低收。)我什么时候答应卖给你了？",
+      "seed": 22611802,
+      "settings": {
+        "cfg_value": 2.0,
+        "inference_timesteps": 20,
+        "max_len": 750,
+        "retry_badcase": true,
+        "retry_badcase_max_times": 1
+      },
+      "sourceLines": [
+        38
+      ],
+      "seconds": 1.76,
+      "sampleRate": 48000,
+      "durationToGenerateSeconds": 1.94,
+      "outputGain": 1.0,
+      "sha256": "071497639a829e2cee50452603162bdac67b7a31939d00aadb0d59687ae00a98",
+      "reference": "制作/公共资产/声线/候选/v03/C01/A/本嗓.wav",
+      "referenceSHA256": "dd2106866d29967979c9eadcc180320441894f842ed590d41c45b01bd0a5d577"
+    },
+    "A/04-桥上喊人": {
+      "file": "A/04-桥上喊人.wav",
+      "name": "朴直外谷青年",
+      "text": "严承！我们还没过去！",
+      "instruction": "向桥对岸急喊，名和姓一口发出去，换一口短气立刻跟上。还没咬清，过去向远处喊实，话到这儿立刻收住。",
+      "modelText": "(向桥对岸急喊，名和姓一口发出去，换一口短气立刻跟上。还没咬清，过去向远处喊实，话到这儿立刻收住。)严承！我们还没过去！",
+      "seed": 22611803,
+      "settings": {
+        "cfg_value": 2.0,
+        "inference_timesteps": 20,
+        "max_len": 750,
+        "retry_badcase": true,
+        "retry_badcase_max_times": 1
+      },
+      "sourceLines": [
+        10
+      ],
+      "seconds": 2.72,
+      "sampleRate": 48000,
+      "durationToGenerateSeconds": 3.22,
+      "outputGain": 1.0,
+      "sha256": "0cc183f2bc35f55894e1aea6d8bf6f895609b996e3875c609052c45992852a7b",
+      "reference": "制作/公共资产/声线/候选/v03/C01/A/本嗓.wav",
+      "referenceSHA256": "dd2106866d29967979c9eadcc180320441894f842ed590d41c45b01bd0a5d577"
+    },
+    "B/本嗓": {
+      "file": "B/本嗓.wav",
+      "name": "清峻少年剑修感",
+      "text": "先把凭条收好。药没炼出来，还得等。这株叶背有三道赤纹，是不是你要的？",
+      "instruction": "真人仙侠剧青年男主，二十岁出头，标准普通话，单人近讲干声。中音偏低，干爽集中，声线清瘦而结实。起字轻，实字落得清晰但不刻意加重，短气口后接下一句，尾音很快聚拢。克制、警觉，像当面跟同门说话。",
+      "modelText": "(真人仙侠剧青年男主，二十岁出头，标准普通话，单人近讲干声。中音偏低，干爽集中，声线清瘦而结实。起字轻，实字落得清晰但不刻意加重，短气口后接下一句，尾音很快聚拢。克制、警觉，像当面跟同门说话。)先把凭条收好。药没炼出来，还得等。这株叶背有三道赤纹，是不是你要的？",
+      "seed": 22611712,
+      "settings": {
+        "cfg_value": 2.0,
+        "inference_timesteps": 20,
+        "max_len": 750,
+        "retry_badcase": true,
+        "retry_badcase_max_times": 1
+      },
+      "sourceLines": [
+        137,
+        150
+      ],
+      "seconds": 5.6,
+      "sampleRate": 48000,
+      "durationToGenerateSeconds": 6.05,
+      "outputGain": 1.0,
+      "sha256": "12b1cc27b5dad159b7bf1feb45b919adbf05be08415cbefd0e3efa9a42237c82"
+    },
+    "B/01-还工分": {
+      "file": "B/01-还工分.wav",
+      "name": "清峻少年剑修感",
+      "text": "月底前还你。",
+      "instruction": "接过同伴周野递来的工分牌，挨近对方说。月底说清期限，还你轻而笃定，最后一个字贴着对方落下来。",
+      "modelText": "(接过同伴周野递来的工分牌，挨近对方说。月底说清期限，还你轻而笃定，最后一个字贴着对方落下来。)月底前还你。",
+      "seed": 22611800,
+      "settings": {
+        "cfg_value": 2.0,
+        "inference_timesteps": 20,
+        "max_len": 750,
+        "retry_badcase": true,
+        "retry_badcase_max_times": 1
+      },
+      "sourceLines": [
+        24
+      ],
+      "seconds": 1.28,
+      "sampleRate": 48000,
+      "durationToGenerateSeconds": 1.44,
+      "outputGain": 1.0,
+      "sha256": "81401a2eed56b76540d6304193d8b561efed978c4636133301b486c1482499ef",
+      "reference": "制作/公共资产/声线/候选/v03/C01/B/本嗓.wav",
+      "referenceSHA256": "12b1cc27b5dad159b7bf1feb45b919adbf05be08415cbefd0e3efa9a42237c82"
+    },
+    "B/02-丹房拒绝": {
+      "file": "B/02-丹房拒绝.wav",
+      "name": "清峻少年剑修感",
+      "text": "我排了三个月。你等下一炉吧。",
+      "instruction": "古装正剧中守着自己刚领到的封瓶，当面回绝同门。把三个月说实，停短半拍。第二句一口气说完，吧自然往下收，礼数还在。",
+      "modelText": "(古装正剧中守着自己刚领到的封瓶，当面回绝同门。把三个月说实，停短半拍。第二句一口气说完，吧自然往下收，礼数还在。)我排了三个月。你等下一炉吧。",
+      "seed": 22611801,
+      "settings": {
+        "cfg_value": 2.0,
+        "inference_timesteps": 20,
+        "max_len": 750,
+        "retry_badcase": true,
+        "retry_badcase_max_times": 1
+      },
+      "sourceLines": [
+        33
+      ],
+      "seconds": 2.24,
+      "sampleRate": 48000,
+      "durationToGenerateSeconds": 2.38,
+      "outputGain": 1.0,
+      "sha256": "79e834e1d1c038771ce010970186099f973e625dec3d79f3aa1f8329a5e68f81",
+      "reference": "制作/公共资产/声线/候选/v03/C01/B/本嗓.wav",
+      "referenceSHA256": "12b1cc27b5dad159b7bf1feb45b919adbf05be08415cbefd0e3efa9a42237c82"
+    },
+    "B/03-丹房追问": {
+      "file": "B/03-丹房追问.wav",
+      "name": "清峻少年剑修感",
+      "text": "我什么时候答应卖给你了？",
+      "instruction": "严承已经夺药喝下。听到送你便接上，什么和时候一带而过，答应两个字顶住对方。问得紧，句尾低收。",
+      "modelText": "(严承已经夺药喝下。听到送你便接上，什么和时候一带而过，答应两个字顶住对方。问得紧，句尾低收。)我什么时候答应卖给你了？",
+      "seed": 22611802,
+      "settings": {
+        "cfg_value": 2.0,
+        "inference_timesteps": 20,
+        "max_len": 750,
+        "retry_badcase": true,
+        "retry_badcase_max_times": 1
+      },
+      "sourceLines": [
+        38
+      ],
+      "seconds": 1.6,
+      "sampleRate": 48000,
+      "durationToGenerateSeconds": 1.94,
+      "outputGain": 1.0,
+      "sha256": "fca823d47b9e09ea3c422e085b06dfaae48b96d739ad6f50dc54fac83b12d206",
+      "reference": "制作/公共资产/声线/候选/v03/C01/B/本嗓.wav",
+      "referenceSHA256": "12b1cc27b5dad159b7bf1feb45b919adbf05be08415cbefd0e3efa9a42237c82"
+    },
+    "B/04-桥上喊人": {
+      "file": "B/04-桥上喊人.wav",
+      "name": "清峻少年剑修感",
+      "text": "严承！我们还没过去！",
+      "instruction": "向桥对岸急喊，名和姓一口发出去，换一口短气立刻跟上。还没咬清，过去向远处喊实，话到这儿立刻收住。",
+      "modelText": "(向桥对岸急喊，名和姓一口发出去，换一口短气立刻跟上。还没咬清，过去向远处喊实，话到这儿立刻收住。)严承！我们还没过去！",
+      "seed": 22611803,
+      "settings": {
+        "cfg_value": 2.0,
+        "inference_timesteps": 20,
+        "max_len": 750,
+        "retry_badcase": true,
+        "retry_badcase_max_times": 1
+      },
+      "sourceLines": [
+        10
+      ],
+      "seconds": 1.76,
+      "sampleRate": 48000,
+      "durationToGenerateSeconds": 2.08,
+      "outputGain": 1.0,
+      "sha256": "89af5539da06f04db76118037c23070adc2430e5f5bec85bf374417e8f09f0e9",
+      "reference": "制作/公共资产/声线/候选/v03/C01/B/本嗓.wav",
+      "referenceSHA256": "12b1cc27b5dad159b7bf1feb45b919adbf05be08415cbefd0e3efa9a42237c82"
+    },
+    "C/本嗓": {
+      "file": "C/本嗓.wav",
+      "name": "明直武戏青年",
+      "text": "先把凭条收好。药没炼出来，还得等。这株叶背有三道赤纹，是不是你要的？",
+      "instruction": "古装武戏里的成年青年男主，二十岁出头，标准普通话，单人近讲干声。中音区有开阔的实声，音色明直略亮，咬字有弹性。开口利落，短句自然连起来，末字给足后收住。平时说话开诚，气息有练武青年的活力，音量自然。",
+      "modelText": "(古装武戏里的成年青年男主，二十岁出头，标准普通话，单人近讲干声。中音区有开阔的实声，音色明直略亮，咬字有弹性。开口利落，短句自然连起来，末字给足后收住。平时说话开诚，气息有练武青年的活力，音量自然。)先把凭条收好。药没炼出来，还得等。这株叶背有三道赤纹，是不是你要的？",
+      "seed": 22611723,
+      "settings": {
+        "cfg_value": 2.0,
+        "inference_timesteps": 20,
+        "max_len": 750,
+        "retry_badcase": true,
+        "retry_badcase_max_times": 1
+      },
+      "sourceLines": [
+        137,
+        150
+      ],
+      "seconds": 5.12,
+      "sampleRate": 48000,
+      "durationToGenerateSeconds": 7.16,
+      "outputGain": 1.0,
+      "sha256": "5d202798857d4636f0c24b77e9d3617b3f901737dca27a362750977c7d3c930f"
+    },
+    "C/01-还工分": {
+      "file": "C/01-还工分.wav",
+      "name": "明直武戏青年",
+      "text": "月底前还你。",
+      "instruction": "接过同伴周野递来的工分牌，挨近对方说。月底说清期限，还你轻而笃定，最后一个字贴着对方落下来。",
+      "modelText": "(接过同伴周野递来的工分牌，挨近对方说。月底说清期限，还你轻而笃定，最后一个字贴着对方落下来。)月底前还你。",
+      "seed": 22611800,
+      "settings": {
+        "cfg_value": 2.0,
+        "inference_timesteps": 20,
+        "max_len": 750,
+        "retry_badcase": true,
+        "retry_badcase_max_times": 1
+      },
+      "sourceLines": [
+        24
+      ],
+      "seconds": 1.12,
+      "sampleRate": 48000,
+      "durationToGenerateSeconds": 1.34,
+      "outputGain": 1.0,
+      "sha256": "f2ed31cc3f3e0dd9246dd38aeaf4fd46e9b0cb2c9f1b33706302719863ab0c6f",
+      "reference": "制作/公共资产/声线/候选/v03/C01/C/本嗓.wav",
+      "referenceSHA256": "5d202798857d4636f0c24b77e9d3617b3f901737dca27a362750977c7d3c930f"
+    },
+    "C/02-丹房拒绝": {
+      "file": "C/02-丹房拒绝.wav",
+      "name": "明直武戏青年",
+      "text": "我排了三个月。你等下一炉吧。",
+      "instruction": "古装正剧中守着自己刚领到的封瓶，当面回绝同门。把三个月说实，停短半拍。第二句一口气说完，吧自然往下收，礼数还在。",
+      "modelText": "(古装正剧中守着自己刚领到的封瓶，当面回绝同门。把三个月说实，停短半拍。第二句一口气说完，吧自然往下收，礼数还在。)我排了三个月。你等下一炉吧。",
+      "seed": 22611801,
+      "settings": {
+        "cfg_value": 2.0,
+        "inference_timesteps": 20,
+        "max_len": 750,
+        "retry_badcase": true,
+        "retry_badcase_max_times": 1
+      },
+      "sourceLines": [
+        33
+      ],
+      "seconds": 1.92,
+      "sampleRate": 48000,
+      "durationToGenerateSeconds": 2.27,
+      "outputGain": 1.0,
+      "sha256": "636c47c3ea5b1d557c819cbaf6d06024d8d631f15d98cc36931804afc09b08c7",
+      "reference": "制作/公共资产/声线/候选/v03/C01/C/本嗓.wav",
+      "referenceSHA256": "5d202798857d4636f0c24b77e9d3617b3f901737dca27a362750977c7d3c930f"
+    },
+    "C/03-丹房追问": {
+      "file": "C/03-丹房追问.wav",
+      "name": "明直武戏青年",
+      "text": "我什么时候答应卖给你了？",
+      "instruction": "严承已经夺药喝下。听到送你便接上，什么和时候一带而过，答应两个字顶住对方。问得紧，句尾低收。",
+      "modelText": "(严承已经夺药喝下。听到送你便接上，什么和时候一带而过，答应两个字顶住对方。问得紧，句尾低收。)我什么时候答应卖给你了？",
+      "seed": 22611802,
+      "settings": {
+        "cfg_value": 2.0,
+        "inference_timesteps": 20,
+        "max_len": 750,
+        "retry_badcase": true,
+        "retry_badcase_max_times": 1
+      },
+      "sourceLines": [
+        38
+      ],
+      "seconds": 2.08,
+      "sampleRate": 48000,
+      "durationToGenerateSeconds": 2.42,
+      "outputGain": 1.0,
+      "sha256": "1eabe30f5e6514e553150432cd03db9ffd2189ac8fbc34b4cbdcfe6d5ba2f743",
+      "reference": "制作/公共资产/声线/候选/v03/C01/C/本嗓.wav",
+      "referenceSHA256": "5d202798857d4636f0c24b77e9d3617b3f901737dca27a362750977c7d3c930f"
+    },
+    "C/04-桥上喊人": {
+      "file": "C/04-桥上喊人.wav",
+      "name": "明直武戏青年",
+      "text": "严承！我们还没过去！",
+      "instruction": "向桥对岸急喊，名和姓一口发出去，换一口短气立刻跟上。还没咬清，过去向远处喊实，话到这儿立刻收住。",
+      "modelText": "(向桥对岸急喊，名和姓一口发出去，换一口短气立刻跟上。还没咬清，过去向远处喊实，话到这儿立刻收住。)严承！我们还没过去！",
+      "seed": 22611803,
+      "settings": {
+        "cfg_value": 2.0,
+        "inference_timesteps": 20,
+        "max_len": 750,
+        "retry_badcase": true,
+        "retry_badcase_max_times": 1
+      },
+      "sourceLines": [
+        10
+      ],
+      "seconds": 1.6,
+      "sampleRate": 48000,
+      "durationToGenerateSeconds": 1.88,
+      "outputGain": 1.0,
+      "sha256": "709aaab7f11f6ce74558dfee4f39277156cdc0193db3a2c66bc9b8d32adaeea2",
+      "reference": "制作/公共资产/声线/候选/v03/C01/C/本嗓.wav",
+      "referenceSHA256": "5d202798857d4636f0c24b77e9d3617b3f901737dca27a362750977c7d3c930f"
+    }
+  },
+  "controlOriginal": {
+    "record": "制作/公共资产/声线/候选/v01/生成记录.json",
+    "take": "C01/scene",
+    "audio": "制作/公共资产/声线/候选/v01/C01/台词试音.wav"
+  }
+}

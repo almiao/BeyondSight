@@ -1,0 +1,366 @@
+{
+  "C01/base": {
+    "sha256": "c330ea53d6ed273633bb20f4fdde2a4a6ce5bb56abc076fdcfe1a99ea4803c6d",
+    "text": "你先把东西放这儿。我看一眼，等确认了再走。柜上的那件也留着，晚些时候我来取。",
+    "transcript": "你先把东西放这儿我看一眼等确认了再走柜上的内剑也留着晚些时候我来取",
+    "pinyinSequenceRatio": 0.97,
+    "reviewFlag": "homophone_or_minor_difference"
+  },
+  "C02/base": {
+    "sha256": "a8970816b1237aca3f2f9b6cd437c5b484b0ec8a8a19db839e06b3c19b0ed6aa",
+    "text": "你先把东西放这儿。我看一眼，等确认了再走。柜上的那件也留着，晚些时候我来取。",
+    "transcript": "你先把东西放这儿我看一眼等确认了再走柜上的那件也留着晚些时候我来取",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "matched"
+  },
+  "C03/base": {
+    "sha256": "d8d4e6694ef55c62830bb22da39880fb3094475e1cb7eaf06f5b696884c1807a",
+    "text": "你先把东西放这儿。我看一眼，等确认了再走。柜上的那件也留着，晚些时候我来取。",
+    "transcript": "你先把东西放这儿我看一眼等确认了再走柜上的内剑也留着晚些时候我来取",
+    "pinyinSequenceRatio": 0.97,
+    "reviewFlag": "homophone_or_minor_difference"
+  },
+  "C04/base": {
+    "sha256": "53528532afd5446d8f5e8cb0ce203521d82323387b88ea8476fbcb2c8cd3e225",
+    "text": "你先把东西放这儿。我看一眼，等确认了再走。柜上的那件也留着，晚些时候我来取。",
+    "transcript": "你先把东西放这儿我看一眼等确认了再走柜上的那件也留着晚些时候我来取",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "matched"
+  },
+  "C05/base": {
+    "sha256": "91c7667487a57ba08f082886fa0d873b9a9fc640a1f947dfb38e901baed87e66",
+    "text": "你先把东西放这儿。我看一眼，等确认了再走。柜上的那件也留着，晚些时候我来取。",
+    "transcript": "你先把东西放这儿我看一眼等确认了再走柜上的那件也留着晚些时候我来取",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "matched"
+  },
+  "C06/base": {
+    "sha256": "0a1a21937668167c2055b8f63e712fac7a0956bf2f2ed03580fc9b8e1d7e5fcc",
+    "text": "你先把东西放这儿。我看一眼，等确认了再走。柜上的那件也留着，晚些时候我来取。",
+    "transcript": "你先把东西放这儿我看一眼等确认了再走柜上的内剑也留着晚些时候我来取",
+    "pinyinSequenceRatio": 0.97,
+    "reviewFlag": "homophone_or_minor_difference"
+  },
+  "C07/base": {
+    "sha256": "e40ca5acd25f08086a0ab34c1f80742b9551c855ca8101359999b4a36963ce19",
+    "text": "你先把东西放这儿。我看一眼，等确认了再走。柜上的那件也留着，晚些时候我来取。",
+    "transcript": "你先把东西放这儿我看一眼等确认了再走柜上的内剑也留着晚些时候我来取",
+    "pinyinSequenceRatio": 0.97,
+    "reviewFlag": "homophone_or_minor_difference"
+  },
+  "C08-medic/base": {
+    "sha256": "ffb43de33b483ef785d4d1d9ff5c2c01f93ab28e85efea3048625a42c3729ccc",
+    "text": "你先把东西放这儿。我看一眼，等确认了再走。柜上的那件也留着，晚些时候我来取。",
+    "transcript": "你先把东西放这儿我看一眼等确认了再走柜上的那件也留着晚些时候我来取",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "matched"
+  },
+  "C08-guard/base": {
+    "sha256": "cac80db0db969d7f2fc0b5a40e37cb32317b1d4a61b2a1f88523294a51f499a3",
+    "text": "你先把东西放这儿。我看一眼，等确认了再走。柜上的那件也留着，晚些时候我来取。",
+    "transcript": "你先把东西放这儿我看一眼等确认了再走柜上的内剑也留着晚些时候我来取",
+    "pinyinSequenceRatio": 0.97,
+    "reviewFlag": "homophone_or_minor_difference"
+  },
+  "C08-herb-worker/base": {
+    "sha256": "4122529367999e5d08d4d493ee2822245a1f856f00e14590150faddacb9e868a",
+    "text": "你先把东西放这儿。我看一眼，等确认了再走。柜上的那件也留着，晚些时候我来取。",
+    "transcript": "你先把东西放这儿我看一眼等确认了再走柜上的那劲儿也留着晚些时候我来取",
+    "pinyinSequenceRatio": 0.955,
+    "reviewFlag": "check_wording"
+  },
+  "C08-driver/base": {
+    "sha256": "9e02fc1a727df888c74999fc698acd3d7814449d32696578e619317e3702a624",
+    "text": "你先把东西放这儿。我看一眼，等确认了再走。柜上的那件也留着，晚些时候我来取。",
+    "transcript": "你先把东西放这儿我看一眼等确认了再走柜上的那件也留着晚些时候我来取",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "matched"
+  },
+  "C09/base": {
+    "sha256": "b5615674fd9d08879f2c5ea534d96f0ced3219047af7dd723f56f89b05da355a",
+    "text": "你先把东西放这儿。我看一眼，等确认了再走。柜上的那件也留着，晚些时候我来取。",
+    "transcript": "你先把东西放这儿我看一眼等确认了再走柜上的那件也留着晚些时候我来取",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "matched"
+  },
+  "V01/base": {
+    "sha256": "c5e70fb014c854494594555050ac19de6deee5c6ecfe500fcae6af399e548f14",
+    "text": "你先把东西放这儿。我看一眼，等确认了再走。柜上的那件也留着，晚些时候我来取。",
+    "transcript": "你先把东西放这儿我看一眼等确认了再走柜上的那件也留着晚些时候我来取",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "matched"
+  },
+  "V02/base": {
+    "sha256": "70a554cfe9c19ce696f8ace782c047d4703368b4c5a1860b5a75373559990de4",
+    "text": "你先把东西放这儿。我看一眼，等确认了再走。柜上的那件也留着，晚些时候我来取。",
+    "transcript": "你先把东西放这儿我看一眼等确认了再走柜上的那件也留着晚些时候我来取",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "matched"
+  },
+  "V03/base": {
+    "sha256": "eb142fd592c0bb90745ae583632b81d015bca639096ccb42bbb73b28f4152617",
+    "text": "你先把东西放这儿。我看一眼，等确认了再走。柜上的那件也留着，晚些时候我来取。",
+    "transcript": "你先把东西放这儿我看一眼等确认了再走柜上的内剑也留着晚些时候我来取",
+    "pinyinSequenceRatio": 0.97,
+    "reviewFlag": "homophone_or_minor_difference"
+  },
+  "V04/base": {
+    "sha256": "0b6078c261241040a6cbc9709888f4dfdb0ce01758fe0929bc3be7456d08dc7b",
+    "text": "你先把东西放这儿。我看一眼，等确认了再走。柜上的那件也留着，晚些时候我来取。",
+    "transcript": "你先把东西放这儿我看一眼等确认了再走柜上的内剑也留着晚些时候我来取",
+    "pinyinSequenceRatio": 0.97,
+    "reviewFlag": "homophone_or_minor_difference"
+  },
+  "V05/base": {
+    "sha256": "0ab08178d204dc4150d9d6c2b456c922f2585eae2afabd867d97849b53d9b19c",
+    "text": "你先把东西放这儿。我看一眼，等确认了再走。柜上的那件也留着，晚些时候我来取。",
+    "transcript": "你先把东西放这儿我看一眼等确认了再走柜上的内剑也留着晚些时候我来取",
+    "pinyinSequenceRatio": 0.97,
+    "reviewFlag": "homophone_or_minor_difference"
+  },
+  "V06/base": {
+    "sha256": "d968eaeed328990e0cb5609b68df12d21e78f3f0301fdfeb85e10470f5d827da",
+    "text": "你先把东西放这儿。我看一眼，等确认了再走。柜上的那件也留着，晚些时候我来取。",
+    "transcript": "你先把东西放这儿我看一眼等确认了再走柜上的那件也留着晚些时候我来取",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "matched"
+  },
+  "V07/base": {
+    "sha256": "2305717ba7c6e730c859bc4216b173302342ddabd5806c800b08b4f183a4012c",
+    "text": "你先把东西放这儿。我看一眼，等确认了再走。柜上的那件也留着，晚些时候我来取。",
+    "transcript": "你先把东西放这儿我看一眼等确认了再走柜上的那件也留着晚些时候我来取",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "matched"
+  },
+  "V08/base": {
+    "sha256": "d0b682491a9d38458ac620eea34da6f222c1f360424b231242d91899055f8d59",
+    "text": "你先把东西放这儿。我看一眼，等确认了再走。柜上的那件也留着，晚些时候我来取。",
+    "transcript": "你先把东西放这儿我看一眼等确认了再走柜上的那件也留着晚些时候我来取",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "matched"
+  },
+  "V09/base": {
+    "sha256": "32a65b6867bd4bfb0cae01758e29db22b33effc9d2b6f4c8d93dd11cf2403cad",
+    "text": "你先把东西放这儿。我看一眼，等确认了再走。柜上的那件也留着，晚些时候我来取。",
+    "transcript": "你先把东西放这儿我看一眼等确认了再走柜上的那件也留着晚些时候我来取",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "matched"
+  },
+  "V10/base": {
+    "sha256": "1b03db30a1428dc52d2efd47812a038505057bc69803cf8dda4e16976cce7eca",
+    "text": "你先把东西放这儿。我看一眼，等确认了再走。柜上的那件也留着，晚些时候我来取。",
+    "transcript": "你先把东西放这儿我看一眼等确认了再走柜上的内剑也留着晚些时候我来取",
+    "pinyinSequenceRatio": 0.97,
+    "reviewFlag": "homophone_or_minor_difference"
+  },
+  "V11/base": {
+    "sha256": "8881a43228c6b8ac6d1ed3fcd4d1c4084b7f0f6ec76def41a8fc31e6dfef4def",
+    "text": "你先把东西放这儿。我看一眼，等确认了再走。柜上的那件也留着，晚些时候我来取。",
+    "transcript": "你先把东西放这儿我看一眼等确认了再走柜上的内剑也留着晚些时候我来取",
+    "pinyinSequenceRatio": 0.97,
+    "reviewFlag": "homophone_or_minor_difference"
+  },
+  "V12/base": {
+    "sha256": "cc50e974dcb0f169403cbeaa7b86d5b52bd578a3f8f4f273a6298087722c36ba",
+    "text": "你先把东西放这儿。我看一眼，等确认了再走。柜上的那件也留着，晚些时候我来取。",
+    "transcript": "你先把东西放这儿我看一眼等确认了再走柜上的那件也留着晚些时候我来取",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "matched"
+  },
+  "V13/base": {
+    "sha256": "d64a238f4ad86285d80face84626adcb790549a075bd5a98191854c33c5520a2",
+    "text": "你先把东西放这儿。我看一眼，等确认了再走。柜上的那件也留着，晚些时候我来取。",
+    "transcript": "你先把东西放这儿我看一眼等确认了再走柜上的那件也留着晚些时候我来取",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "matched"
+  },
+  "V14/base": {
+    "sha256": "c88a39cab52733bf9cff00f7ee804d67c747b3ba313611577d38e94c00a1fe21",
+    "text": "你先把东西放这儿。我看一眼，等确认了再走。柜上的那件也留着，晚些时候我来取。",
+    "transcript": "你先把东西放这儿我看一眼等确认了再走柜上的那件也留着晚些时候我来取",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "matched"
+  },
+  "V15/base": {
+    "sha256": "e6d7f2af308ed4b223e1f0503f4f358deece9be12d98fcb530f7eca7aec507fd",
+    "text": "你先把东西放这儿。我看一眼，等确认了再走。柜上的那件也留着，晚些时候我来取。",
+    "transcript": "你先把东西放这儿我看一眼等确认了再走柜上的内剑也留着晚些时候我来取",
+    "pinyinSequenceRatio": 0.97,
+    "reviewFlag": "homophone_or_minor_difference"
+  },
+  "V16/base": {
+    "sha256": "398952fa5152fc2ff2c5f3e127219d0074d35c2da89c5e686a10571b3b51bb32",
+    "text": "你先把东西放这儿。我看一眼，等确认了再走。柜上的那件也留着，晚些时候我来取。",
+    "transcript": "你先把东西放这儿我看一眼等确认了再走柜上的那件也留着晚些时候我来取",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "matched"
+  },
+  "V17/base": {
+    "sha256": "144a29c24138c8363388167bb97f679dc0f218e9d4179d7cf3806e9a38eaf110",
+    "text": "你先把东西放这儿。我看一眼，等确认了再走。柜上的那件也留着，晚些时候我来取。",
+    "transcript": "你先把东西放这儿我看一眼等确认了再走柜上的那件也留着晚些时候我来取",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "matched"
+  },
+  "C01/scene": {
+    "sha256": "1bd1c4a58ba656faaf20843ce203a3706d5e327fef1fd87e2519fa59990a48ff",
+    "text": "我排了三个月。你等下一炉吧。",
+    "transcript": "我排了三个月你等下一炉吧",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "matched"
+  },
+  "C02/scene": {
+    "sha256": "c553da8e96b1ec74266b40f424a4bef9b8b38542df93e87768f7279d38094bb2",
+    "text": "四十四，全在这儿。器坊月底才收料钱。",
+    "transcript": "44全在这儿气方月底才收了钱",
+    "pinyinSequenceRatio": 0.933,
+    "reviewFlag": "check_wording"
+  },
+  "C03/scene": {
+    "sha256": "f1bf2a60736e841ead322a612416993d8a2330ca6890a7d5e08ad223a266601a",
+    "text": "陆寻，你这瓶让给我。",
+    "transcript": "陆寻你这瓶让给我",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "matched"
+  },
+  "C04/scene": {
+    "sha256": "7aa6a0189f755790902119a62dea66fb3b07657de241df8c58878f901cfd832b",
+    "text": "下回开山礼，站高点。我要你看清那最后一环。",
+    "transcript": "下回开山里站高点我要你看清那最后一环",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "homophone_or_minor_difference"
+  },
+  "C05/scene": {
+    "sha256": "6d50dbec636ac82ee2693194945e2b645eee84c7c05f26bba4601c91bfe23dda",
+    "text": "少的就是这味赤纹芝。药能让你多练几回，第三息还得你自己接上。",
+    "transcript": "少的就是这位赤文芝要能让你多练几回第三息还得你自己接上",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "homophone_or_minor_difference"
+  },
+  "C06/scene": {
+    "sha256": "b55a43d9df93e6a9c24289bc8501bb8bf6cb2f24c6035bd1948cf2512fc6b1e3",
+    "text": "还是你俩搭手快。上回在青崖教你看测阵石，没白教。",
+    "transcript": "还是你俩打手快上回在青崖教你看测证时没白酒",
+    "pinyinSequenceRatio": 0.905,
+    "reviewFlag": "check_wording"
+  },
+  "C07/scene": {
+    "sha256": "5362bd4fa8d7b2bf747ccc624204ec967181b415e3e474730a526eae53cf894d",
+    "text": "今天就剩这一瓶，陆寻领了。",
+    "transcript": "今天就剩这一瓶陆寻领了",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "matched"
+  },
+  "C08-medic/scene": {
+    "sha256": "97ebd715ec24a7548eeeff7db1a9dd71e5dd4c5f1b63d1220b3009c725949597",
+    "text": "养脉藤的成熟藤髓。先前在青崖旧药窟采过，如今那里还封着。",
+    "transcript": "养麦腾得成熟腾髓先前在青崖旧药窟采过如今那里还疯着",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "homophone_or_minor_difference"
+  },
+  "C08-guard/scene": {
+    "sha256": "40abe6170a597832a94b97ad5a5f2fc1845801b117f73b4709600facfe216f63",
+    "text": "封上再拆就迟了。谁跟我去看一眼？",
+    "transcript": "风尚再拆就迟了谁跟我去看一眼",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "homophone_or_minor_difference"
+  },
+  "C08-herb-worker/scene": {
+    "sha256": "94d23cdbc0b525350cbf39ae274f7ec14ae0def4c477c452b98594346fc4c3d6",
+    "text": "不就差一条纹吗？",
+    "transcript": "不就差一条文吗",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "homophone_or_minor_difference"
+  },
+  "C08-driver/scene": {
+    "sha256": "11e4d6b4c799bd5b8f0302fa475917c0a69301c993a8655f2e153053445fdbdd",
+    "text": "车轮都检查过了。药筐放稳，人到齐就走。",
+    "transcript": "车轮都检查过了药框放稳人到齐就走",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "homophone_or_minor_difference"
+  },
+  "C09/scene": {
+    "sha256": "4c18926a0cb2333c8c484f65c29b5d2dcec7dc9112485bf57af63b50f647e1f1",
+    "text": "好。你留在这，剩下的我来。",
+    "transcript": "好你留在这儿剩下的我来",
+    "pinyinSequenceRatio": 0.952,
+    "reviewFlag": "check_wording"
+  },
+  "C01/index": {
+    "sha256": "6e226903f32d62fbe2ca09f8c11bea22685957ce725780fed7b44907bcf2ac9e",
+    "text": "我排了三个月。你等下一炉吧。",
+    "transcript": "我排了三个月你等下一录吧",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "homophone_or_minor_difference"
+  },
+  "C03/index": {
+    "sha256": "a42f24130305e3bd20280b81c1260d8cd05c0df99a48c9de077ab5e599cac9ac",
+    "text": "陆寻，你这瓶让给我。",
+    "transcript": "陆寻你这瓶让给我",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "matched"
+  },
+  "C04/index": {
+    "sha256": "583e7a1376c85e628cfec6912543a450c9eba56a6d17677e590737e8c6a85d7e",
+    "text": "下回开山礼，站高点。我要你看清那最后一环。",
+    "transcript": "下回开山里站高点我要你看清那最后一环",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "homophone_or_minor_difference"
+  },
+  "C07/index": {
+    "sha256": "2a6573229e0ee5369200d652396e65336e8ea194e0890b57daaae310074d0256",
+    "text": "今天就剩这一瓶，陆寻领了。",
+    "transcript": "今天就剩这一瓶陆寻领了",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "matched"
+  },
+  "C02/index": {
+    "sha256": "2d82c987b8fb70778db4ec1ac2a564c0a57576b8cc5229f24456aee9c9d1a66d",
+    "text": "四十四，全在这儿。器坊月底才收料钱。",
+    "transcript": "四十四全在这儿七方月底才收料钱",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "homophone_or_minor_difference"
+  },
+  "C06/index": {
+    "sha256": "6d06a0aa170ec9fc172483668d8b98e87a6a5cb8d6863b23f41809fff972683f",
+    "text": "还是你俩搭手快。上回在青崖教你看测阵石，没白教。",
+    "transcript": "还是你俩搭手快上回在青崖教你看测诊室没白叫",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "homophone_or_minor_difference"
+  },
+  "Breeze/C04/design": {
+    "sha256": "ca303995a8dbe222e611742d6803d6d2f91070075a6537fa6e0b83c9def6cef2",
+    "text": "你先把东西放这儿。我看一眼，等确认了再走。柜上的那件也留着，晚些时候我来取。",
+    "transcript": "你先把东西放这儿我看一眼等确认了再走柜上的那件也留着晚些时候我来去",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "homophone_or_minor_difference"
+  },
+  "Breeze/C03/direction": {
+    "sha256": "92e8468fca76b747952401bfe22e9dd63537a045d3b73ed4253b8aa0b663b0d0",
+    "text": "陆寻，你这瓶让给我。",
+    "transcript": "若萱你这篇让给我",
+    "pinyinSequenceRatio": 0.625,
+    "reviewFlag": "check_wording"
+  },
+  "Breeze/C04/direction": {
+    "sha256": "61a7c43aa39cb173662710556572859fd60b0f028990cae9ea31ec0ef322b837",
+    "text": "下回开山礼，站高点。我要你看清那最后一环。",
+    "transcript": "下回开山里站高点我要你看清的最后一环",
+    "pinyinSequenceRatio": 0.944,
+    "reviewFlag": "check_wording"
+  },
+  "Breeze/C05/direction": {
+    "sha256": "331432251c8fbcf71d7f11bdd7683914022b7c19684f05aafd596be9f7720ad9",
+    "text": "少的就是这味赤纹芝。药能让你多练几回，第三息还得你自己接上。",
+    "transcript": "少的就是这位赤文芝要能让你多练几回第三息还得你自己接上",
+    "pinyinSequenceRatio": 1.0,
+    "reviewFlag": "homophone_or_minor_difference"
+  },
+  "Breeze/C09/direction": {
+    "sha256": "2d08230c6055b594eeea7986a9b6b528c88e42920ed4d64ce327ad333f9a91a3",
+    "text": "好。你留在这，剩下的我来。",
+    "transcript": "好你留在这儿剩下的我来",
+    "pinyinSequenceRatio": 0.952,
+    "reviewFlag": "check_wording"
+  }
+}
