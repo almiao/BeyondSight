@@ -1,5 +1,0 @@
-integrated_multimodal_description: [Shot 1] A continuous eye-level two-shot with the window frame and wooden counter oriented as in the opening still. Lu Xun occupies frame left and Yan Cheng frame right, about one arm’s length apart. At about 1.3 seconds Yan Cheng (S2) raises his eyes to Lu Xun and makes a quiet, self-assured request: <d>[Chinese] 陆寻，你这瓶让给我。</d> Lu Xun draws the sealed celadon bottle closer with his right hand, looks directly back at Yan Cheng and answers evenly: <d>[Chinese] 我排了三个月。你等下一炉吧。</d> When one man speaks the other man listens with lips closed. After the reply, Lu Xun angles his left shoulder as if to leave. The sealed bottle remains in his right hand against his chest. Leave the camera on both faces through the quiet beat. Five stones remain on the wooden counter. No subtitle or cut.
-
-overall_soundscape: Sparse morning room tone, very soft sleeve rustle and clear separate dry dialogue for the two speakers.
-
-non_diegetic_music: N/A

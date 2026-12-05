@@ -1,5 +1,0 @@
-integrated_multimodal_description: [Shot 1] A single steady medium close shot along the counter from the corridor side. Yan Cheng, on screen right, has just set five gray-green spirit stones on the counter in the opening frame. He removes his empty right hand from beside them and keeps it away from Lu Xun's bottle. He looks up at the off-screen clerk. Within the first two seconds Yan Cheng (S2) speaks promptly, with the easy confidence of someone expecting service: <d>[Chinese] 给我也来一瓶凝气散。</d> The off-screen dispensary clerk (S3), sounding practical and matter-of-fact, answers immediately: <d>[Chinese] 今天就剩这一瓶，陆寻领了。</d> Yan Cheng listens with his lips closed as his attention starts to turn toward Lu Xun. The small sealed celadon bottle remains in Lu Xun’s right hand at the left edge. Keep five stones separate, flat on the counter and unchanged. One shot, no generated subtitles.
-
-overall_soundscape: Quiet corridor air, one faint residual stone-on-wood clink, restrained natural room tone under the two spoken lines.
-
-non_diegetic_music: N/A
