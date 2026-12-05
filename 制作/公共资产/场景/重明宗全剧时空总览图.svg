@@ -1,0 +1,297 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1160" width="1600" height="1160" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif">
+  <defs>
+    <radialGradient id="skyRealm" cx="50%" cy="32%" r="72%">
+      <stop offset="0%" stop-color="#1A2639"/>
+      <stop offset="48%" stop-color="#111927"/>
+      <stop offset="100%" stop-color="#090D16"/>
+    </radialGradient>
+    <linearGradient id="cloudSeaBand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2A4365" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#ECC94B" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#2A4365" stop-opacity="0.15"/>
+    </linearGradient>
+    <filter id="glowGold" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <marker id="arrGold" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D69E2E"/>
+    </marker>
+    <marker id="arrCrimson" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FC8181"/>
+    </marker>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4FD1C5"/>
+    </marker>
+  </defs>
+
+  <!-- Deep Celestial Cartography Background -->
+  <rect width="1600" height="1160" fill="url(#skyRealm)"/>
+  <rect x="16" y="16" width="1568" height="1128" fill="none" stroke="#B7944A" stroke-width="2" stroke-opacity="0.7"/>
+  <rect x="24" y="24" width="1552" height="1112" fill="none" stroke="#B7944A" stroke-width="0.7" stroke-opacity="0.35"/>
+
+  <!-- Concentric Geographic Distance Rings Centered on Cloud-Terrace Hub (800, 505) -->
+  <g fill="none" stroke="#ECC94B" stroke-opacity="0.16" stroke-dasharray="6,6">
+    <ellipse cx="800" cy="505" rx="230" ry="130"/>
+    <ellipse cx="800" cy="505" rx="460" ry="260"/>
+    <ellipse cx="800" cy="505" rx="690" ry="395"/>
+  </g>
+  <text x="1035" y="498" fill="#D69E2E" fill-opacity="0.55" font-size="11">← 半径十里圈</text>
+  <text x="1265" y="498" fill="#D69E2E" fill-opacity="0.55" font-size="11">← 半径二十里圈（峰间云海）</text>
+  <text x="1415" y="395" fill="#D69E2E" fill-opacity="0.55" font-size="11">← 半径三十五里山外界域</text>
+
+  <!-- Header -->
+  <rect x="36" y="34" width="1528" height="62" rx="4" fill="#0D131F" fill-opacity="0.88" stroke="#B7944A" stroke-width="1.2"/>
+  <text x="56" y="61" fill="#F6E6C2" font-size="22" font-weight="bold" letter-spacing="1.5">《见仙 · 山门》百里重明仙凡云海比例尺堪舆全图（M01–M06 全24处地点）</text>
+  <text x="56" y="83" fill="#A0AEC0" font-size="12.5">一峰隔十里 · 万丈云海断层隔绝仙凡 ｜ 比例基准：山门↔山腰云梯攀行小半时辰 · 各内峰相距15–25里云涛 · 山门↔青崖外谷10里</text>
+
+  <!-- Scale Bar & Legend -->
+  <g transform="translate(1130, 44)">
+    <line x1="0" y1="14" x2="120" y2="14" stroke="#F6E05E" stroke-width="2"/>
+    <line x1="0" y1="9" x2="0" y2="19" stroke="#F6E05E" stroke-width="2"/>
+    <line x1="60" y1="10" x2="60" y2="18" stroke="#F6E05E" stroke-width="1.5"/>
+    <line x1="120" y1="9" x2="120" y2="19" stroke="#F6E05E" stroke-width="2"/>
+    <text x="0" y="32" fill="#F6E05E" font-size="11">0</text>
+    <text x="50" y="32" fill="#F6E05E" font-size="11">5里</text>
+    <text x="108" y="32" fill="#F6E05E" font-size="11">10里</text>
+
+    <circle cx="170" cy="12" r="5" fill="#F6E05E"/>
+    <text x="182" y="16" fill="#E2E8F0" font-size="11.5">云上仙峰天阙</text>
+    <circle cx="275" cy="12" r="5" fill="#FC8181"/>
+    <text x="287" y="16" fill="#E2E8F0" font-size="11.5">山外绝涧险地</text>
+    <line x1="165" y1="30" x2="198" y2="30" stroke="#FC8181" stroke-width="2" stroke-dasharray="5,3"/>
+    <text x="205" y="34" fill="#FEB2B2" font-size="11.5">严氏走私/旧矿暗道</text>
+  </g>
+
+  <!-- ==================== CLOUD-SEA DIVIDING FAULT BELT ==================== -->
+  <rect x="36" y="618" width="1528" height="44" rx="4" fill="url(#cloudSeaBand)" stroke="#ECC94B" stroke-opacity="0.35" stroke-dasharray="10,5"/>
+  <text x="800" y="645" text-anchor="middle" fill="#F6E05E" font-size="13.5" font-weight="bold" letter-spacing="3">▲ 云海之上：千五百丈至三千丈仙门八峰（虹桥剑光相望） ═══ 万丈云瀑断层 ═══ 云海之下：山脚凡尘与百里青崖险涧 ▼</text>
+
+  <!-- ==================== ROUTES & FLIGHT/MOUNTAIN PATHS ==================== -->
+  <!-- Central Heavenly Staircase: Sect Gate -> Cloud-Terrace Arena -> Main Peak -->
+  <line x1="800" y1="712" x2="800" y2="545" stroke="#F6E05E" stroke-width="3" marker-end="url(#arrGold)"/>
+  <line x1="800" y1="455" x2="800" y2="232" stroke="#D69E2E" stroke-width="2" stroke-dasharray="8,4" marker-end="url(#arrGold)"/>
+
+  <!-- Cloud Bridges / Mountain Trails to Inner Peaks (Wide Distances!) -->
+  <path d="M 740 485 Q 520 410 345 335" fill="none" stroke="#D69E2E" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#arrGold)"/>
+  <path d="M 745 470 Q 570 320 455 240" fill="none" stroke="#D69E2E" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#arrGold)"/>
+  <path d="M 855 480 Q 1060 390 1235 280" fill="none" stroke="#D69E2E" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#arrGold)"/>
+  <path d="M 860 500 Q 1055 495 1190 420" fill="none" stroke="#D69E2E" stroke-width="1.8" marker-end="url(#arrGold)"/>
+  <path d="M 1110 495 L 865 505" fill="none" stroke="#68D391" stroke-width="2" marker-end="url(#arrGold)"/>
+
+  <!-- Liangyi Stele Earth-Vein Surge (M05 Open Dao) -->
+  <path d="M 1095 225 Q 960 355 835 480" fill="none" stroke="#4FD1C5" stroke-width="2" stroke-dasharray="4,4" marker-end="url(#arrCyan)"/>
+
+  <!-- Secret Path 1: Old Mine Tunnel (Yan Mansion -> Liangyi Cave Inner Hall) -->
+  <path d="M 1065 715 Q 1390 540 1165 225" fill="none" stroke="#FC8181" stroke-width="2" stroke-dasharray="7,4" marker-end="url(#arrCrimson)"/>
+
+  <!-- Secret Path 2: West Mid-Slope Bamboo Path (Old Beast Pen <-> Bamboo Path <-> Black Pine Forest) -->
+  <path d="M 595 855 Q 445 730 485 555" fill="none" stroke="#FC8181" stroke-width="2" stroke-dasharray="7,4" marker-end="url(#arrCrimson)"/>
+  <path d="M 515 565 Q 640 860 1315 1045" fill="none" stroke="#FC8181" stroke-width="1.8" stroke-dasharray="8,5" marker-end="url(#arrCrimson)"/>
+
+  <!-- Outskirts Roads (M01-M04) -->
+  <line x1="800" y1="752" x2="800" y2="838" stroke="#CBD5E0" stroke-width="2.5" marker-end="url(#arrGold)"/>
+  <line x1="755" y1="862" x2="635" y2="862" stroke="#CBD5E0" stroke-width="1.8" marker-end="url(#arrGold)"/>
+  <line x1="845" y1="862" x2="965" y2="862" stroke="#CBD5E0" stroke-width="1.8" marker-end="url(#arrGold)"/>
+  <line x1="800" y1="882" x2="800" y2="948" stroke="#FC8181" stroke-width="2.5" marker-end="url(#arrCrimson)"/>
+  <line x1="800" y1="998" x2="800" y2="1052" stroke="#FC8181" stroke-width="2.5" marker-end="url(#arrCrimson)"/>
+  <path d="M 845 872 Q 1030 915 1105 965" fill="none" stroke="#FC8181" stroke-width="1.8" stroke-dasharray="5,3" marker-end="url(#arrCrimson)"/>
+
+  <!-- Three Red-List Outskirts Expeditions (M04: 25-35 Li away!) -->
+  <path d="M 755 715 Q 350 560 195 195" fill="none" stroke="#63B3ED" stroke-width="1.6" stroke-dasharray="6,5" marker-end="url(#arrCyan)"/>
+  <path d="M 745 728 Q 280 640 155 445" fill="none" stroke="#F6AD55" stroke-width="1.6" stroke-dasharray="6,5" marker-end="url(#arrCrimson)"/>
+  <path d="M 855 742 Q 1180 815 1355 885" fill="none" stroke="#68D391" stroke-width="1.6" stroke-dasharray="6,5" marker-end="url(#arrGold)"/>
+
+  <!-- ==================== UPPER REALM NODES (ABOVE CLOUD SEA) ==================== -->
+
+  <!-- 1. Chongming Main Peak (3000 Zhang, +25 Li North) -->
+  <g transform="translate(800, 175)">
+    <circle cx="0" cy="0" r="14" fill="#ECC94B" fill-opacity="0.25" filter="url(#glowGold)"/>
+    <circle cx="0" cy="0" r="6" fill="#F6E05E" stroke="#FFFFFF" stroke-width="1.5"/>
+    <rect x="-215" y="-58" width="430" height="48" rx="4" fill="#0F172A" fill-opacity="0.9" stroke="#ECC94B" stroke-width="1.5"/>
+    <text x="0" y="-38" text-anchor="middle" fill="#F6E05E" font-size="14" font-weight="bold">★ 重明主峰天宫 · 三堂中枢（海拔三千丈 · 距云阶天坪25里云涛）</text>
+    <text x="0" y="-19" text-anchor="middle" fill="#CBD5E0" font-size="11.5">主殿/封苑禁库 ｜ 戒律堂偏殿与水牢 [M01/M02启瞳#2] ｜ 镇山堂与死牢 [M04/M06]</text>
+  </g>
+
+  <!-- 2. Cold Pool Sword Flat (Far North Foothills, 35 Li) -->
+  <g transform="translate(185, 180)">
+    <circle cx="0" cy="0" r="6" fill="#63B3ED" filter="url(#glowGold)"/>
+    <rect x="-135" y="-52" width="270" height="44" rx="4" fill="#1A202C" fill-opacity="0.9" stroke="#63B3ED" stroke-width="1.2"/>
+    <text x="0" y="-33" text-anchor="middle" fill="#90CDF4" font-size="12.5" font-weight="bold">北极三十五里 · 寒潭古剑坪 [M04裴线]</text>
+    <text x="0" y="-16" text-anchor="middle" fill="#CBD5E0" font-size="11">万年冰雾潭心孤石 · 破困龙阵逼乌针毒</text>
+  </g>
+
+  <!-- 3. Liangyi Ancient Cave (Northeast Rear Cliff Border, 22 Li) -->
+  <g transform="translate(1135, 205)">
+    <circle cx="0" cy="0" r="7" fill="#4FD1C5" filter="url(#glowGold)"/>
+    <rect x="-155" y="-62" width="355" height="52" rx="4" fill="#1A202C" fill-opacity="0.92" stroke="#4FD1C5" stroke-width="1.4"/>
+    <text x="22" y="-42" text-anchor="middle" fill="#81E6D9" font-size="13" font-weight="bold">后山绝壁交界 · 两仪古洞（上古逆仙试道窟）[M05]</text>
+    <text x="22" y="-22" text-anchor="middle" fill="#CBD5E0" font-size="11">断龙石内六层诛七层严承夺子简(启瞳#4) · 敛神石台 vs 照脉壁</text>
+  </g>
+
+  <!-- 4. Zhuxing Peak (Northwest 22 Li) -->
+  <g transform="translate(445, 228)">
+    <circle cx="0" cy="0" r="5.5" fill="#F6AD55"/>
+    <rect x="-125" y="-46" width="250" height="38" rx="4" fill="#0F172A" fill-opacity="0.88" stroke="#F6AD55"/>
+    <text x="0" y="-29" text-anchor="middle" fill="#FBD38D" font-size="12" font-weight="bold">西北二十二里 · 铸星峰器坊 [M03/M06]</text>
+    <text x="0" y="-14" text-anchor="middle" fill="#CBD5E0" font-size="10.8">内炉房周野抡八千锤铸剑 / 外坊拉风箱</text>
+  </g>
+
+  <!-- 5. Three Support Peaks (Floating Cloud Islands, 18 Li) -->
+  <g transform="translate(625, 315)">
+    <circle cx="0" cy="0" r="4.5" fill="#CBD5E0"/>
+    <text x="0" y="-12" text-anchor="middle" fill="#A0AEC0" font-size="11.5" font-weight="bold">朱箓峰(符) · 天枢峰(阵) · 万兽峰(御兽)</text>
+    <text x="0" y="16" text-anchor="middle" fill="#718096" font-size="10.5">隔云十余里环拱 · 大典瑞兽与符阵支撑</text>
+  </g>
+
+  <!-- 6. Wuling Peak (West 20 Li) -->
+  <g transform="translate(330, 335)">
+    <circle cx="0" cy="0" r="6" fill="#F56565" filter="url(#glowGold)"/>
+    <rect x="-135" y="10" width="270" height="42" rx="4" fill="#0F172A" fill-opacity="0.88" stroke="#F56565"/>
+    <text x="0" y="28" text-anchor="middle" fill="#FEB2B2" font-size="12.5" font-weight="bold">西极二十里 · 五灵峰与观星岩 [M01/M03/M06]</text>
+    <text x="0" y="45" text-anchor="middle" fill="#CBD5E0" font-size="10.8">贺首座授试火令 · 赤阳火柱夺彩 · 雪夜碰酒坛</text>
+  </g>
+
+  <!-- 7. Crimson Fire Ravine (Far West Outskirts 32 Li) -->
+  <g transform="translate(142, 455)">
+    <circle cx="0" cy="0" r="6" fill="#ED8936" filter="url(#glowGold)"/>
+    <rect x="-105" y="10" width="225" height="42" rx="4" fill="#1A202C" fill-opacity="0.9" stroke="#ED8936"/>
+    <text x="7" y="28" text-anchor="middle" fill="#FBD38D" font-size="12" font-weight="bold">西外三十二里 · 赤火涧炎窟 [M04秦]</text>
+    <text x="7" y="44" text-anchor="middle" fill="#CBD5E0" font-size="10.8">九环火煞局露金瞳倒灌地火焚四死士</text>
+  </g>
+
+  <!-- 8. Wenjian Peak (Northeast Snow Peak 18 Li) -->
+  <g transform="translate(1255, 272)">
+    <circle cx="0" cy="0" r="6.5" fill="#90CDF4" filter="url(#glowGold)"/>
+    <rect x="-145" y="10" width="305" height="46" rx="4" fill="#0F172A" fill-opacity="0.9" stroke="#90CDF4" stroke-width="1.3"/>
+    <text x="7" y="28" text-anchor="middle" fill="#BEE3F8" font-size="12.5" font-weight="bold">东极雪巅十八里 · 问剑峰（石廊 / 听剑崖）[M03/M06]</text>
+    <text x="7" y="46" text-anchor="middle" fill="#CBD5E0" font-size="10.8">启瞳#3：斗拱窃音符·三尺隔音霜障立死盟 ｜ 雪月刻剑痕</text>
+  </g>
+
+  <!-- 9. Baicao Peak (East Terraced Peak 15 Li) & Mid-Slope Pill House -->
+  <g transform="translate(1210, 412)">
+    <circle cx="0" cy="0" r="6" fill="#68D391" filter="url(#glowGold)"/>
+    <rect x="-125" y="-50" width="285" height="42" rx="4" fill="#0F172A" fill-opacity="0.9" stroke="#68D391"/>
+    <text x="17" y="-32" text-anchor="middle" fill="#9AE6B4" font-size="12.5" font-weight="bold">东峰十五里 · 百草峰（济生院 / 山腰药庐）[M01-M06]</text>
+    <text x="17" y="-15" text-anchor="middle" fill="#CBD5E0" font-size="10.8">周野断脉黄金三日50石保手 · 苏禾暖灯清瞳银针</text>
+  </g>
+
+  <g transform="translate(1135, 502)">
+    <circle cx="0" cy="0" r="5" fill="#68D391"/>
+    <rect x="-15" y="-18" width="285" height="40" rx="4" fill="#0F172A" fill-opacity="0.88" stroke="#48BB78"/>
+    <text x="127" y="-1" text-anchor="middle" fill="#9AE6B4" font-size="12" font-weight="bold">东山腰五里 · 丹房窗口与后坪 [M01/M03]</text>
+    <text x="127" y="15" text-anchor="middle" fill="#CBD5E0" font-size="10.8">撕《采芝榜》立契 · 套大典铁角兽辇 · 兑主炉凝气丹</text>
+  </g>
+
+  <!-- 10. CENTRAL HUB: CLOUD-TERRACE CIRCULAR ARENA (1500 Zhang) -->
+  <g transform="translate(800, 505)">
+    <circle cx="0" cy="0" r="42" fill="#ECC94B" fill-opacity="0.16" stroke="#F6E05E" stroke-width="2" filter="url(#glowGold)"/>
+    <circle cx="0" cy="0" r="24" fill="none" stroke="#F6E05E" stroke-width="1" stroke-dasharray="3,3"/>
+    <circle cx="0" cy="0" r="6" fill="#FFFFFF"/>
+    <rect x="-245" y="46" width="490" height="58" rx="5" fill="#0D131F" fill-opacity="0.95" stroke="#F6E05E" stroke-width="1.8"/>
+    <text x="0" y="66" text-anchor="middle" fill="#F6E05E" font-size="14" font-weight="bold">◎ 山腰云瀑之巅 · 千丈正圆形『云阶天坪』（海拔千五百丈 · 两千人巨场）</text>
+    <text x="0" y="84" text-anchor="middle" fill="#E2E8F0" font-size="11">• M01开山礼：东甬道候场铁角兽遭灰符催狂冲撞外环观众席，秦晚自数十丈天心台弃环飞掠驰援</text>
+    <text x="0" y="99" text-anchor="middle" fill="#81E6D9" font-size="11">• M03偏角练闭目回息剑 ｜ M05照脉壁破山落点 ｜ M06启瞳#5：天心台破九层裂风刃·爆严嵩母简</text>
+  </g>
+
+  <!-- 11. West Mid-Slope Bamboo Secret Path -->
+  <g transform="translate(480, 545)">
+    <circle cx="0" cy="0" r="5.5" fill="#FC8181"/>
+    <rect x="-235" y="-22" width="222" height="44" rx="4" fill="#2A1215" fill-opacity="0.9" stroke="#FC8181" stroke-dasharray="5,3"/>
+    <text x="-124" y="-3" text-anchor="middle" fill="#FEB2B2" font-size="12" font-weight="bold">西山腰幽谷 · 荒废竹林暗道 [M01/M02]</text>
+    <text x="-124" y="14" text-anchor="middle" fill="#E2E8F0" font-size="10.6">绕开正门走私线 · 十一日三更截50石尾款</text>
+  </g>
+
+  <!-- ==================== LOWER REALM NODES (BELOW CLOUD SEA) ==================== -->
+
+  <!-- 12. Grand Sect Gate & Foot Courtyards -->
+  <g transform="translate(800, 730)">
+    <circle cx="0" cy="0" r="7" fill="#F6E05E"/>
+    <rect x="-145" y="-22" width="290" height="44" rx="4" fill="#0F172A" fill-opacity="0.92" stroke="#D69E2E" stroke-width="1.5"/>
+    <text x="0" y="-3" text-anchor="middle" fill="#F6E05E" font-size="13" font-weight="bold">万丈白玉正门 &amp; 山门红榜牌坊 [M02/M04/M06]</text>
+    <text x="0" y="14" text-anchor="middle" fill="#CBD5E0" font-size="10.8">登云阶天坪需攀千级天梯小半时辰 · 山脚暗巷药童遇害</text>
+  </g>
+
+  <g transform="translate(545, 728)">
+    <circle cx="0" cy="0" r="5" fill="#CBD5E0"/>
+    <rect x="-215" y="-20" width="205" height="42" rx="4" fill="#0F172A" fill-opacity="0.88" stroke="#718096"/>
+    <text x="-112" y="-2" text-anchor="middle" fill="#E2E8F0" font-size="12" font-weight="bold">山脚西三里 · 杂役院木屋 [全剧]</text>
+    <text x="-112" y="15" text-anchor="middle" fill="#A0AEC0" font-size="10.6">四更收双讯 · 守灵破三层 · 初雪夜赠剑</text>
+  </g>
+
+  <g transform="translate(1055, 728)">
+    <circle cx="0" cy="0" r="5" fill="#CBD5E0"/>
+    <rect x="12" y="-20" width="235" height="42" rx="4" fill="#0F172A" fill-opacity="0.88" stroke="#718096"/>
+    <text x="129" y="-2" text-anchor="middle" fill="#E2E8F0" font-size="12" font-weight="bold">山脚东四里 · 外院世家私宅与严氏密室</text>
+    <text x="129" y="15" text-anchor="middle" fill="#FEB2B2" font-size="10.6">M02夜潜角门夺银 / M04授子简与旧矿秘道</text>
+  </g>
+
+  <!-- 13. Outskirts South 10 Li: Qingya Pass, Beast Pen (West 3 Li), Temp Herb Garden (East 3 Li) -->
+  <g transform="translate(800, 862)">
+    <circle cx="0" cy="0" r="6" fill="#CBD5E0"/>
+    <rect x="-72" y="-18" width="144" height="36" rx="4" fill="#1A202C" stroke="#A0AEC0"/>
+    <text x="0" y="-2" text-anchor="middle" fill="#F7FAFC" font-size="12" font-weight="bold">山外南十里 · 青崖界门</text>
+    <text x="0" y="13" text-anchor="middle" fill="#F6E05E" font-size="10.5">出山门疾行两刻钟</text>
+  </g>
+
+  <g transform="translate(618, 862)">
+    <circle cx="0" cy="0" r="5.5" fill="#FC8181"/>
+    <rect x="-235" y="-20" width="224" height="42" rx="4" fill="#2A1215" fill-opacity="0.9" stroke="#FC8181"/>
+    <text x="-123" y="-2" text-anchor="middle" fill="#FEB2B2" font-size="12" font-weight="bold">界门西岔三里 · 旧兽栏货闸 [M01]</text>
+    <text x="-123" y="14" text-anchor="middle" fill="#E2E8F0" font-size="10.6">大典铁角兽调入地 · 查三号木销灰符暗格</text>
+  </g>
+
+  <g transform="translate(982, 862)">
+    <circle cx="0" cy="0" r="5.5" fill="#68D391"/>
+    <rect x="12" y="-20" width="228" height="42" rx="4" fill="#12261E" fill-opacity="0.9" stroke="#68D391"/>
+    <text x="126" y="-2" text-anchor="middle" fill="#9AE6B4" font-size="12" font-weight="bold">界门东岔三里 · 外谷临时药圃 [M01]</text>
+    <text x="126" y="14" text-anchor="middle" fill="#E2E8F0" font-size="10.6">苏禾藏灰斑验单 · 破严家灰叶毒草栽赃</text>
+  </g>
+
+  <!-- 14. Qingya Chasm Bridge & Isolated East Herb Slope (South 13-15 Li) -->
+  <g transform="translate(800, 972)">
+    <circle cx="0" cy="0" r="7" fill="#FC8181" filter="url(#glowGold)"/>
+    <rect x="-255" y="-22" width="510" height="46" rx="4" fill="#2A1215" fill-opacity="0.95" stroke="#FC8181" stroke-width="1.6"/>
+    <text x="0" y="-3" text-anchor="middle" fill="#FEB2B2" font-size="12.5" font-weight="bold">山外南十三里 · 青崖葬魂涧三十丈铁索桥 &amp; 涧底断层残龛 [M01冷开场 / M02]</text>
+    <text x="0" y="15" text-anchor="middle" fill="#E2E8F0" font-size="10.8">桥北哨亭撞见逃回药童 · 陆寻蹬断板推周野上下层窄岩台 · 两兽坠渊 · 眉血融逆仙左目</text>
+  </g>
+
+  <g transform="translate(800, 1078)">
+    <circle cx="0" cy="0" r="6.5" fill="#F56565"/>
+    <rect x="-225" y="-18" width="450" height="42" rx="4" fill="#2A1215" fill-opacity="0.92" stroke="#F56565"/>
+    <text x="0" y="0" text-anchor="middle" fill="#FED7D7" font-size="12.5" font-weight="bold">桥南绝壁孤岛 · 东药坡老石棚（三面万丈绝渊，唯铁索桥一线生路）[M02]</text>
+    <text x="0" y="17" text-anchor="middle" fill="#CBD5E0" font-size="10.8">每月初十开禁 · 陈伯撞塌横梁埋黑桩拖住严承一刻钟 · 严承催灰符引岩狌企图啃尸毁迹</text>
+  </g>
+
+  <!-- 15. Monster Cave, Herb Valley & Black Pine Forest -->
+  <g transform="translate(1125, 978)">
+    <circle cx="0" cy="0" r="6" fill="#FC8181"/>
+    <rect x="-15" y="10" width="265" height="44" rx="4" fill="#2A1215" fill-opacity="0.9" stroke="#FC8181"/>
+    <text x="117" y="28" text-anchor="middle" fill="#FEB2B2" font-size="12" font-weight="bold">青崖后谷十八里 · 青崖妖窟铁闸 [M03]</text>
+    <text x="117" y="45" text-anchor="middle" fill="#E2E8F0" font-size="10.6">一线天窄台斩六层铁背狌夺三纹芝与伴生玉髓</text>
+  </g>
+
+  <g transform="translate(1375, 895)">
+    <circle cx="0" cy="0" r="5.5" fill="#68D391"/>
+    <rect x="-125" y="-48" width="265" height="40" rx="4" fill="#12261E" fill-opacity="0.9" stroke="#68D391"/>
+    <text x="7" y="-30" text-anchor="middle" fill="#9AE6B4" font-size="12" font-weight="bold">南外二十八里 · 百草灵药谷竹庐 [M04苏]</text>
+    <text x="7" y="-14" text-anchor="middle" fill="#E2E8F0" font-size="10.6">独守窄门引发瞳火反噬 · 苏禾银针刺穴封脉</text>
+  </g>
+
+  <g transform="translate(1335, 1058)">
+    <circle cx="0" cy="0" r="5.5" fill="#B794F4"/>
+    <rect x="-15" y="-18" width="235" height="42" rx="4" fill="#1E152A" fill-opacity="0.92" stroke="#B794F4"/>
+    <text x="102" y="0" text-anchor="middle" fill="#D6BCFA" font-size="12" font-weight="bold">东南二十里 · 黑松林 [M03反派密谋]</text>
+    <text x="102" y="16" text-anchor="middle" fill="#E2E8F0" font-size="10.6">严承献《青崖巡防图》领十二层阴煞蚀心符</text>
+  </g>
+
+  <!-- 16. Distant 300-Li Tribute Cloud Ship Inset (Bottom Left) -->
+  <g transform="translate(46, 985)">
+    <rect width="315" height="122" rx="6" fill="#1A1429" fill-opacity="0.95" stroke="#B794F4" stroke-width="1.8" stroke-dasharray="8,4"/>
+    <text x="14" y="24" fill="#D6BCFA" font-size="13" font-weight="bold">【远隔三百里云海 · 比例尺外独立远景】</text>
+    <text x="14" y="45" fill="#F6E05E" font-size="12.5" font-weight="bold">苍梧云海 · 玄天上宗岁贡行辕楼船 [M06片尾]</text>
+    <text x="14" y="65" fill="#E2E8F0" font-size="10.8">• 赤霞外务执事献古洞八字残石与寻灵子盘</text>
+    <text x="14" y="83" fill="#FEB2B2" font-size="10.8">• 金丹巡察使揭破三百年前『上古逆仙·本命左目』</text>
+    <text x="14" y="101" fill="#A0AEC0" font-size="10.5">• 藏天线：子盘崩断失踪 ｜ 开道线：血线遥锁重明宗</text>
+  </g>
+</svg>
