@@ -1,2 +1,9 @@
-# Codex 第一部《山门》全篇联玩（M01–M03 v2.0 候选同步）
-唯一输入 `故事/山门/新版/山门全篇.story.json`，beyondsight.text-story v1。六幕、48完整阶段结局；M01–M03 已同步 v2.0 候选高频互动与作死回退彩蛋，并按八路出口 `m04.home.{trace|herb}.{pursue|seal}.{duel|join}` 无缝衔接 M04–M06。开篇 `m01.cold`，scene完整visual/dialogue/setting；choice按next；end为本部结局。原duel节点ID代表独取，不再是比赛。静态全路径可达校验通过。
+# Codex 第一部《山门》全篇联玩接入约定（唯一底稿自动编译 v3.0）
+
+- **唯一人工维护底稿**：`故事/山门/新版/M01_山门之下.md` — `M06_谁的仙路.md`（语法见[唯一底稿协作规范](唯一底稿协作规范.md)）。
+- **自动编译产物**（勿手改故事文案）：`故事/山门/新版/山门全篇.story.json`（`beyondsight.text-story` v1）与 `故事/山门/新版/山门全篇.html`。
+- **同步与多工种导出命令**：
+  - 编译联玩 JSON/HTML 并校验全路径 DAG：`python 工具/创作台/sync_story.py`
+  - 仅校验底稿语法与可达性：`python 工具/创作台/sync_story.py --check`
+  - 导出全剧分角色配音台本与分镜段落清单：`python 工具/创作台/sync_story.py --export-sheets`
+- **创作台联动**：在见仙创作台「剧情画布 / 分幕进度」保存任意 `M0x_*.md` 时，画布与顺读即时重绘，后台自动重编 `story.json` 与 `山门全篇.html`。
