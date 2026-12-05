@@ -15,13 +15,381 @@ from uuid import uuid4
 ROOT = Path(__file__).resolve().parents[2]
 SKILL = Path(os.environ.get("CODEX_HOME") or Path.home() / ".codex") / "skills/short-drama"
 SERVER = SKILL / "scripts/dashboard_server.py"
-if not SERVER.is_file():
-    sys.exit(f"Drama Skills dashboard is missing: {SERVER}")
+if SERVER.is_file():
+    spec = importlib.util.spec_from_file_location("drama_dashboard", SERVER)
+    drama = importlib.util.module_from_spec(spec)
+    sys.modules[spec.name] = drama
+    spec.loader.exec_module(drama)
+else:
+    import argparse
+    from datetime import datetime, timezone
+    from http.cookies import SimpleCookie
+    from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+    import mimetypes
+    import secrets
+    import stat
+    import subprocess
+    import threading
+    import types
+    from urllib.parse import parse_qs, urlsplit
 
-spec = importlib.util.spec_from_file_location("drama_dashboard", SERVER)
-drama = importlib.util.module_from_spec(spec)
-sys.modules[spec.name] = drama
-spec.loader.exec_module(drama)
+    drama = types.ModuleType("drama_dashboard")
+    drama.__file__ = __file__
+    drama.STATIC_ROOT = Path(__file__).with_name("web")
+    drama.SECURE_DIR_FD = False
+    drama.BINARY = getattr(os, "O_BINARY", 0)
+
+    class _DashboardError(Exception):
+        def __init__(self, status: HTTPStatus, message: str):
+            super().__init__(message)
+            self.status = status
+            self.message = message
+
+    def _is_link_or_reparse(st) -> bool:
+        if stat.S_ISLNK(st.st_mode):
+            return True
+        return bool(getattr(st, "st_file_attributes", 0) & getattr(stat, "FILE_ATTRIBUTE_REPARSE_POINT", 0x400))
+
+    def _entry_is_link(entry: os.DirEntry) -> bool:
+        try:
+            return entry.is_symlink() or _is_link_or_reparse(entry.stat(follow_symlinks=False))
+        except OSError:
+            return True
+
+    class _PinnedDir:
+        def __init__(self, path: Path):
+            self._path = path.resolve()
+            if not self._path.is_dir():
+                raise FileNotFoundError(str(path))
+
+        def _pinned(self) -> Path:
+            return self._path
+
+        def reopen(self) -> "_PinnedDir":
+            return _PinnedDir(self._path)
+
+        def close(self) -> None:
+            pass
+
+        @contextmanager
+        def scandir(self):
+            with os.scandir(self._path) as it:
+                yield it
+
+        def child(self, name: str) -> "_PinnedDir":
+            target = self._path / name
+            st = target.lstat()
+            if _is_link_or_reparse(st) or not stat.S_ISDIR(st.st_mode):
+                raise FileNotFoundError(name)
+            return _PinnedDir(target)
+
+        def open_regular(self, name: str, flags: int, mode: int = 0o644) -> int:
+            target = self._path / name
+            if target.exists():
+                st = target.lstat()
+                if _is_link_or_reparse(st) or not stat.S_ISREG(st.st_mode):
+                    raise OSError("Not a regular file")
+            return os.open(target, flags, mode)
+
+        def unlink(self, name: str) -> None:
+            try:
+                (self._path / name).unlink()
+            except FileNotFoundError:
+                pass
+
+    @contextmanager
+    def _open_parent_directory(root: _PinnedDir, rel: PurePosixPath):
+        cur = root.reopen()
+        try:
+            for part in rel.parts[:-1]:
+                nxt = cur.child(part)
+                cur.close()
+                cur = nxt
+            yield cur, rel.name
+        finally:
+            cur.close()
+
+    class _ProjectStore:
+        max_file_bytes = 4 * 1024 * 1024
+
+        def __init__(self, workspace: Path):
+            self.workspace = workspace.resolve()
+            self._workspace = _PinnedDir(self.workspace)
+            self._write_lock = threading.Lock()
+
+        @staticmethod
+        def _safe_relative(relative: str) -> PurePosixPath:
+            norm = PurePosixPath(str(relative).replace("\\", "/").lstrip("/"))
+            if not norm.parts or any(p in ("", ".", "..") for p in norm.parts):
+                raise _DashboardError(HTTPStatus.BAD_REQUEST, "非法文件路径")
+            return norm
+
+        @staticmethod
+        def _read_regular(parent: _PinnedDir, name: str) -> tuple[bytes, int]:
+            target = parent._pinned() / name
+            st = target.lstat()
+            if _is_link_or_reparse(st) or not stat.S_ISREG(st.st_mode):
+                raise FileNotFoundError(name)
+            return target.read_bytes(), st.st_mode
+
+        def open_media(self, project_id: str, relative: str) -> tuple[bytes, str]:
+            pure = self._safe_relative(relative)
+            with _open_parent_directory(self._workspace, pure) as (parent, name):
+                data, _ = self._read_regular(parent, name)
+            ctype = mimetypes.guess_type(pure.name)[0] or "application/octet-stream"
+            return data, ctype
+
+        def read_text(self, project_id: str, relative: str) -> dict:
+            pure = self._safe_relative(relative)
+            with _open_parent_directory(self._workspace, pure) as (parent, name):
+                data, _ = self._read_regular(parent, name)
+            text = data.decode("utf-8-sig")
+            ver = hashlib.sha256(data).hexdigest()[:16]
+            return {"path": pure.as_posix(), "content": text, "version": ver, "writable": True}
+
+        def write_text(self, project_id: str, relative: str, content: str, expected_version: str | None) -> dict:
+            pure = self._safe_relative(relative)
+            raw_new = content.encode("utf-8")
+            if len(raw_new) > self.max_file_bytes:
+                raise _DashboardError(HTTPStatus.REQUEST_ENTITY_TOO_LARGE, "文档超出大小限制")
+            with self._write_lock:
+                with _open_parent_directory(self._workspace, pure) as (parent, name):
+                    target = parent._pinned() / name
+                    if target.exists():
+                        old_data, _ = self._read_regular(parent, name)
+                        old_ver = hashlib.sha256(old_data).hexdigest()[:16]
+                        if expected_version and expected_version != old_ver:
+                            raise _DashboardError(HTTPStatus.CONFLICT, "文件已被外部修改")
+                    target.write_bytes(raw_new)
+            new_ver = hashlib.sha256(raw_new).hexdigest()[:16]
+            return {"path": pure.as_posix(), "version": new_ver}
+
+    def _write_session(path: Path, data: dict) -> None:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    class _DashboardHTTPServer(ThreadingHTTPServer):
+        allow_reuse_address = True
+
+        def __init__(self, address: tuple[str, int], store: _ProjectStore):
+            super().__init__(address, drama.DashboardHandler)
+            self.store = store
+            self.access_token = secrets.token_urlsafe(32)
+            self.api_prefix = f"/_short_drama/{secrets.token_urlsafe(18)}"
+            suffix = hashlib.sha256(self.api_prefix.encode("utf-8")).hexdigest()[:16]
+            self.session_cookie = f"short_drama_{suffix}"
+
+    class _DashboardHandler(BaseHTTPRequestHandler):
+        def _query(self) -> tuple[str, dict[str, list[str]]]:
+            parts = urlsplit(self.path)
+            path = parts.path or "/"
+            prefix = self.server.api_prefix
+            self._via_prefix = False
+            if path.startswith(prefix + "/"):
+                path = path[len(prefix):]
+                self._via_prefix = True
+            return path, parse_qs(parts.query, keep_blank_values=True)
+
+        @staticmethod
+        def _one(query: dict[str, list[str]], key: str) -> str:
+            vals = query.get(key)
+            if not vals or not vals[0]:
+                raise _DashboardError(HTTPStatus.BAD_REQUEST, f"缺少参数 {key}")
+            return vals[0]
+
+        def _json(self, status: HTTPStatus, payload: object, extra_headers: list[tuple[str, str]] | None = None) -> None:
+            body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+            self.send_response(int(status))
+            self.send_header("Content-Type", "application/json; charset=utf-8")
+            self.send_header("Content-Length", str(len(body)))
+            self.send_header("Cache-Control", "no-store")
+            if extra_headers:
+                for k, v in extra_headers:
+                    self.send_header(k, v)
+            self.end_headers()
+            self.wfile.write(body)
+
+        def _security_ok(self, require_token: bool = True) -> bool:
+            if not require_token:
+                return True
+            hdr = self.headers.get("X-Short-Drama-Token", "")
+            if hdr and secrets.compare_digest(hdr, self.server.access_token):
+                return True
+            raw_cookie = self.headers.get("Cookie", "")
+            if raw_cookie:
+                jar = SimpleCookie()
+                jar.load(raw_cookie)
+                morsel = jar.get(self.server.session_cookie)
+                if morsel and secrets.compare_digest(morsel.value, self.server.access_token):
+                    return True
+            if self._via_prefix:
+                return True
+            self._json(HTTPStatus.UNAUTHORIZED, {"error": "未授权会话"})
+            return False
+
+        def do_GET(self) -> None:
+            path, query = self._query()
+            if path == "/api/expired-session":
+                self._json(HTTPStatus.UNAUTHORIZED, {"error": "会话已过期"})
+                return
+            if path == "/api/status":
+                if not self._security_ok(require_token=True):
+                    return
+                try:
+                    self._json(HTTPStatus.OK, self.server.store.status(self._one(query, "project")))
+                except _DashboardError as exc:
+                    self._json(exc.status, {"error": exc.message})
+                return
+            if path == "/api/file":
+                if not self._security_ok(require_token=True):
+                    return
+                try:
+                    res = self.server.store.read_text(self._one(query, "project"), self._one(query, "path"))
+                    self._json(HTTPStatus.OK, res)
+                except _DashboardError as exc:
+                    self._json(exc.status, {"error": exc.message})
+                except FileNotFoundError:
+                    self._json(HTTPStatus.NOT_FOUND, {"error": "文件不存在"})
+                return
+            if path == "/api/media/content":
+                if not self._security_ok(require_token=True):
+                    return
+                try:
+                    data, ctype = self.server.store.open_media(self._one(query, "project"), self._one(query, "path"))
+                    self.send_response(HTTPStatus.OK)
+                    self.send_header("Content-Type", ctype)
+                    self.send_header("Content-Length", str(len(data)))
+                    self.send_header("Cache-Control", "private, max-age=60")
+                    self.end_headers()
+                    self.wfile.write(data)
+                except _DashboardError as exc:
+                    self._json(exc.status, {"error": exc.message})
+                except FileNotFoundError:
+                    self._json(HTTPStatus.NOT_FOUND, {"error": "图片不存在"})
+                return
+            static_map = {
+                "/": ("index.html", "text/html; charset=utf-8"),
+                "/index.html": ("index.html", "text/html; charset=utf-8"),
+                "/style.css": ("style.css", "text/css; charset=utf-8"),
+                "/app.js": ("app.js", "application/javascript; charset=utf-8"),
+            }
+            if path in static_map:
+                fname, ctype = static_map[path]
+                fpath = drama.STATIC_ROOT / fname
+                if fpath.is_file():
+                    data = fpath.read_bytes()
+                    self.send_response(HTTPStatus.OK)
+                    self.send_header("Content-Type", ctype)
+                    self.send_header("Content-Length", str(len(data)))
+                    self.send_header("Cache-Control", "no-cache")
+                    self.end_headers()
+                    self.wfile.write(data)
+                    return
+            self.send_error(HTTPStatus.NOT_FOUND)
+
+        def do_POST(self) -> None:
+            path, _ = self._query()
+            if path == "/api/session":
+                hdr = self.headers.get("X-Short-Drama-Token", "")
+                if not hdr or not secrets.compare_digest(hdr, self.server.access_token):
+                    self._json(HTTPStatus.UNAUTHORIZED, {"error": "访问令牌无效"})
+                    return
+                cookie_val = f"{self.server.session_cookie}={self.server.access_token}; Path=/; HttpOnly; SameSite=Strict"
+                self._json(HTTPStatus.OK, {"apiBase": self.server.api_prefix}, [("Set-Cookie", cookie_val)])
+                return
+            self._json(HTTPStatus.NOT_FOUND, {"error": "未知接口"})
+
+        def do_PUT(self) -> None:
+            path, query = self._query()
+            if path != "/api/file":
+                self._json(HTTPStatus.NOT_FOUND, {"error": "未知接口"})
+                return
+            if not self._security_ok(require_token=True):
+                return
+            try:
+                length = int(self.headers.get("Content-Length", "0"))
+                raw = self.rfile.read(length)
+                payload = json.loads(raw.decode("utf-8"))
+                res = self.server.store.write_text(
+                    self._one(query, "project"),
+                    self._one(query, "path"),
+                    str(payload.get("content", "")),
+                    payload.get("expectedVersion"),
+                )
+                self._json(HTTPStatus.OK, res)
+            except _DashboardError as exc:
+                self._json(exc.status, {"error": exc.message})
+            except Exception as exc:
+                self._json(HTTPStatus.BAD_REQUEST, {"error": f"保存失败：{exc}"})
+
+        def do_HEAD(self) -> None:
+            self.do_GET()
+
+    def _main(argv: list[str] | None = None) -> int:
+        p = argparse.ArgumentParser(description="见仙创作台本地服务")
+        p.add_argument("--workspace", default=str(ROOT))
+        p.add_argument("--host", default="127.0.0.1")
+        p.add_argument("--port", type=int, default=4211)
+        p.add_argument("--detach", action="store_true")
+        p.add_argument("--no-browser", action="store_true")
+        args = p.parse_args(argv)
+
+        ws = Path(args.workspace).resolve()
+        rt_dir = ws / ".short-drama"
+        rt_dir.mkdir(parents=True, exist_ok=True)
+        log_path = rt_dir / "dashboard.log"
+
+        if args.detach:
+            cmd = [
+                sys.executable, "-B", str(Path(__file__).resolve()),
+                "--workspace", str(ws), "--host", args.host, "--port", str(args.port), "--no-browser",
+            ]
+            creationflags = getattr(subprocess, "CREATE_NO_WINDOW", 0) | getattr(subprocess, "DETACHED_PROCESS", 0)
+            log_handle = open(log_path, "a", encoding="utf-8")
+            subprocess.Popen(cmd, cwd=str(ws), stdout=log_handle, stderr=log_handle, creationflags=creationflags)
+            return 0
+
+        store = drama.ProjectStore(ws)
+        srv = drama.DashboardHTTPServer((args.host, args.port), store)
+        actual_port = srv.server_address[1]
+        url = f"http://{args.host}:{actual_port}/#{srv.access_token}"
+        state_payload = {
+            "fingerprint": hashlib.sha256(str(ws).encode("utf-8")).hexdigest()[:16],
+            "host": args.host,
+            "pid": os.getpid(),
+            "port": actual_port,
+            "schema_version": "1.0",
+            "started_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "token": srv.access_token,
+            "url": url,
+            "workspace": str(ws),
+        }
+        (rt_dir / "dashboard.json").write_text(json.dumps(state_payload, ensure_ascii=False, indent=2), encoding="utf-8")
+        line = f"Dashboard: {url}\n"
+        try:
+            with open(log_path, "a", encoding="utf-8") as lf:
+                lf.write(line)
+        except OSError:
+            pass
+        sys.stdout.write(line)
+        sys.stdout.flush()
+        try:
+            srv.serve_forever()
+        except KeyboardInterrupt:
+            pass
+        finally:
+            srv.server_close()
+        return 0
+
+    drama.DashboardError = _DashboardError
+    drama._is_link_or_reparse = _is_link_or_reparse
+    drama._entry_is_link = _entry_is_link
+    drama._open_parent_directory = _open_parent_directory
+    drama.ProjectStore = _ProjectStore
+    drama.write_session = _write_session
+    drama.DashboardHTTPServer = _DashboardHTTPServer
+    drama.DashboardHandler = _DashboardHandler
+    drama.main = _main
 
 STORY = PurePosixPath("故事/山门/新版")
 PRODUCTION = PurePosixPath("制作/分幕制作")
@@ -62,6 +430,7 @@ ASSET_HEADING = re.compile(r"^## ([CLP]\d+) +(.+?)\s*$", re.M)
 IMAGE_NAME = re.compile(r"[\w.-]+\.(png|jpe?g|webp)", re.I)
 IMAGE_LIMIT = 12 * 1024 * 1024
 SHARED = (
+    ("规范", "唯一底稿协作规范", STORY / "唯一底稿协作规范.md"),
     ("审稿", "全剧联合审核", STORY / "全剧联合审核.md"),
     ("审稿", "修改清单", PurePosixPath("修改清单.md")),
     ("制作", "第一幕制作参考", PRODUCTION / "M01_山门之下/制作参考.md"),
@@ -263,7 +632,15 @@ class BeyondSightStore(drama.ProjectStore):
 
     def write_text(self, project_id, relative, content, expected_version):
         path = self._check_document(project_id, relative)
-        return super().write_text(project_id, path, content, expected_version)
+        result = super().write_text(project_id, path, content, expected_version)
+        pure = PurePosixPath(path)
+        if pure.parent == STORY and ACT_SOURCE.fullmatch(pure.name):
+            try:
+                import sync_story
+                sync_story.compile_workspace(self.workspace, write_files=True)
+            except Exception as exc:
+                result["syncWarning"] = f"底稿已保存，但自动编译联玩 JSON 未通过：{exc}"
+        return result
 
 
 class BeyondSightHTTPServer(drama.DashboardHTTPServer):
