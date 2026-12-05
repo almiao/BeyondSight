@@ -1,12 +1,5 @@
 /.short-drama/
 
-# 播放器依赖、构建和测试输出
-node_modules/
-dist/
-/apps/player/build/
-/test-results/
-/tests/fixtures/media/
-
 # 本地 Python 字节码和镜头生成过程中的缓存、诊断日志
 __pycache__/
 /制作/分幕制作/*/生成记录/**/*.artifacts/
